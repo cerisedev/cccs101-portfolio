@@ -4,11 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Single-page portfolio of Glaze Khirsten Lavapie — Aspiring Software Engineer, Python &amp; AI learner, and Creative Designer at Camarines Sur Polytechnic Colleges (CSPC).">
-  <title>Glaze Khirsten Lavapie — Portfolio</title>
+  <title>CereseDev</title>
+  <link rel="icon" type="image/jpeg" href="res/logo.jpg">
+  <link rel="apple-touch-icon" href="res/logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Pacifico&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/jetbrainsmono-nfm.css">
+  <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -112,7 +126,9 @@
     <header class="site-header">
       <div class="container header-inner">
         <div class="brand-group">
-          <a href="#top" class="brand-monogram" aria-label="Glaze Khirsten Lavapie Home">GL</a>
+          <a href="#top" class="brand-monogram" aria-label="CereseDev — Glaze Khirsten Lavapie Home">
+            <img src="res/logo.jpg" alt="CereseDev GL logo" width="44" height="44">
+          </a>
           <nav class="primary-nav" aria-label="Primary Navigation">
             <a href="#top" class="nav-link is-active" aria-current="page">Home</a>
             <a href="#about" class="nav-link">About</a>
@@ -123,7 +139,12 @@
             <a href="#reflections" class="nav-link">Reflections</a>
           </nav>
         </div>
-        <a href="#contact" class="btn btn-secondary header-cta">Let&#39;s Talk</a>
+        <div class="header-actions">
+          <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+          </button>
+          <a href="#contact" class="btn btn-secondary header-cta">Let&#39;s Talk</a>
+        </div>
       </div>
     </header>
 
@@ -162,7 +183,7 @@
 
           <div class="hero-actions animate-enter delay-4">
             <a href="#projects" class="btn btn-primary">
-              <span class="material-symbols-outlined btn-icon-yellow" aria-hidden="true">work</span>
+              <span class="nf-icon btn-icon-yellow" aria-hidden="true">&#xf0b1;</span>
               <span>See My Work</span>
             </a>
             <a href="#about" class="text-link">About Glaze</a>
@@ -170,41 +191,93 @@
         </div>
       </section>
 
-      <!-- PANORAMIC EDITORIAL RIBBON 1 (Scroll-Driven Left Pan) -->
+      <!-- PANORAMIC EDITORIAL RIBBON 1 (Auto-Scrolling Left Marquee) -->
       <div class="panoramic-band panoramic-band-butter" aria-hidden="true">
-        <div class="panoramic-track" data-pan-speed="-0.32" data-pan-base="-120">
-          <span class="panoramic-item">
-            <span>Software Engineering</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Python &amp; AI</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Visual Craft</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>CSPC Computer Science</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Creatives &amp; Editorial</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Software Engineering</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Python &amp; AI</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Visual Craft</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
-          </span>
+        <div class="panoramic-track">
+          <div class="panoramic-group">
+            <span class="panoramic-item">
+              <span>Software Engineering</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Python &amp; AI</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Visual Craft</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>CSPC Computer Science</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Creatives &amp; Editorial</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Software Engineering</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Python &amp; AI</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Visual Craft</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>CSPC Computer Science</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Creatives &amp; Editorial</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+          </div>
+          <div class="panoramic-group">
+            <span class="panoramic-item">
+              <span>Software Engineering</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Python &amp; AI</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Visual Craft</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>CSPC Computer Science</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Creatives &amp; Editorial</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Software Engineering</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Python &amp; AI</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Visual Craft</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>CSPC Computer Science</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#27171A"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81" stroke="#27171A" stroke-width="1.2"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Creatives &amp; Editorial</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#463CDD" stroke="#27171A" stroke-width="1.2"></path></svg>
+            </span>
+          </div>
         </div>
       </div>
 
@@ -218,7 +291,7 @@
               <figure class="polaroid polaroid-left">
                 <div class="polaroid-tape" aria-hidden="true"></div>
                 <div class="polaroid-frame">
-                  <img src="assets/images/placeholder-workspace.svg" alt="Illustrated coding workspace placeholder for Glaze" width="400" height="400">
+                  <img src="res/always-bldg.jpg" alt="Glaze Khirsten Lavapie in JPCS CSPC uniform at a campus event" width="400" height="400">
                 </div>
                 <figcaption class="polaroid-caption">always building</figcaption>
               </figure>
@@ -231,15 +304,15 @@
               </p>
               <ul class="tag-list" aria-label="Core Focus Areas">
                 <li class="pill pill-butter">
-                  <span class="material-symbols-outlined" aria-hidden="true">school</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf19d;</span>
                   <span>BS Computer Science • CSPC</span>
                 </li>
                 <li class="pill pill-peach">
-                  <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf120;</span>
                   <span>Software &amp; AI</span>
                 </li>
                 <li class="pill pill-lotus">
-                  <span class="material-symbols-outlined" aria-hidden="true">palette</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf1fc;</span>
                   <span>Creatives &amp; Editorial</span>
                 </li>
               </ul>
@@ -249,7 +322,7 @@
               <figure class="polaroid polaroid-right">
                 <div class="polaroid-tape" aria-hidden="true"></div>
                 <div class="polaroid-frame">
-                  <img src="assets/images/placeholder-creatives.svg" alt="Illustrated creative nodes placeholder for Glaze" width="400" height="400">
+                  <img src="res/ID%20photo.png" alt="Portrait photo of Glaze Khirsten Lavapie" width="400" height="400">
                 </div>
                 <figcaption class="polaroid-caption">connect the dots</figcaption>
               </figure>
@@ -270,10 +343,10 @@
           </div>
 
           <div class="grid grid-3">
-            <article class="card card-ink">
+            <article class="card card-lavender">
               <div class="card-top">
-                <span class="icon-badge icon-badge-lotus">
-                  <span class="material-symbols-outlined" aria-hidden="true">brush</span>
+                <span class="icon-badge icon-badge-logo">
+                  <img src="res/jpcs-logo.jpg" alt="JPCS CSPC Chapter logo" width="44" height="44">
                 </span>
                 <span class="pill pill-butter">Current</span>
               </div>
@@ -286,7 +359,7 @@
             <article class="card card-butter">
               <div class="card-top">
                 <span class="icon-badge icon-badge-white">
-                  <span class="material-symbols-outlined" aria-hidden="true">code</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf121;</span>
                 </span>
                 <span class="pill pill-white">Building</span>
               </div>
@@ -298,8 +371,8 @@
 
             <article class="card card-blush">
               <div class="card-top">
-                <span class="icon-badge icon-badge-white">
-                  <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+                <span class="icon-badge icon-badge-logo">
+                  <img src="res/Pamana%20logo.jpg" alt="PAMANA News logo" width="44" height="44">
                 </span>
                 <span class="pill pill-white">2024–2026</span>
               </div>
@@ -328,8 +401,8 @@
 
           <div class="grid grid-2">
             <article class="card project-card reveal-left">
-              <div class="project-media">
-                <img src="assets/images/placeholder-ai-project.svg" alt="Preview illustration for CCCS 101 Responsive Portfolio Website" width="640" height="360">
+              <div class="project-media project-media-screenshot">
+                <img src="res/portfolio%20image.png" alt="Screenshot of CereseDev personal portfolio website" width="640" height="360">
               </div>
               <div class="project-body">
                 <div class="project-meta">
@@ -370,43 +443,43 @@
             </article>
 
             <article class="card project-card reveal-left">
-              <div class="project-media">
-                <img src="assets/images/placeholder-editorial.svg" alt="Preview illustration for JPCS CSPC Chapter PubMat Campaign" width="640" height="360">
+              <div class="project-media project-media-artwork">
+                <img src="res/jpcs-work.png" alt="Halubilo 2026 Minecraft-themed event poster for JPCS CSPC Chapter" width="640" height="480">
               </div>
               <div class="project-body">
                 <div class="project-meta">
                   <span class="pill pill-lotus">Creatives &amp; PubMat</span>
                   <span class="eyebrow">JPCS – CSPC</span>
                 </div>
-                <h3 class="card-title">JPCS Visual Branding &amp; PubMat Suite</h3>
+                <h3 class="card-title">Halubilo 2026 — JPCS Event PubMat</h3>
                 <p class="card-copy muted-text">
-                  Event posters, social announcements, and speaker cards crafted for the Junior Philippine Computer Society — CSPC Chapter with consistent typography and hierarchy.
+                  Playful Minecraft-inspired event publicity poster designed for Junior Philippine Computer Society — CSPC Chapter, balancing themed illustration with clear event hierarchy.
                 </p>
                 <ul class="tag-list" aria-label="Skills used">
                   <li class="pill pill-white">Graphic Design</li>
+                  <li class="pill pill-white">Event PubMat</li>
                   <li class="pill pill-white">Visual Hierarchy</li>
-                  <li class="pill pill-white">PubMat</li>
                 </ul>
               </div>
             </article>
 
             <article class="card project-card reveal-right">
-              <div class="project-media">
-                <img src="assets/images/placeholder-editorial.svg" alt="Preview illustration for PAMANA Student Publication" width="640" height="360">
+              <div class="project-media project-media-artwork">
+                <img src="res/jpcs-work-2.png" alt="Tech for Joy outreach poster for JPCS CSPC Chapter" width="640" height="480">
               </div>
               <div class="project-body">
                 <div class="project-meta">
-                  <span class="pill pill-peach">Editorial Leadership</span>
-                  <span class="eyebrow">2024 – 2026</span>
+                  <span class="pill pill-peach">Outreach PubMat</span>
+                  <span class="eyebrow">JPCS – CSPC</span>
                 </div>
-                <h3 class="card-title">PAMANA — Campus Publication</h3>
+                <h3 class="card-title">Tech for Joy — Digital Literacy Campaign</h3>
                 <p class="card-copy muted-text">
-                  Directed editorial planning, fact-checking workflows, and opinion columns as Editor-in-Chief and Editorial Writer at Mother Theresa Colegio De Iriga.
+                  Youth-friendly visual identity and campaign banner for JPCS – CSPC&#39;s digital safety and exploration outreach initiative, crafted with vibrant color and approachable typography.
                 </p>
                 <ul class="tag-list" aria-label="Skills used">
-                  <li class="pill pill-white">Editorial Writing</li>
-                  <li class="pill pill-white">Leadership</li>
-                  <li class="pill pill-white">Layout</li>
+                  <li class="pill pill-white">Campaign Design</li>
+                  <li class="pill pill-white">Illustration Layout</li>
+                  <li class="pill pill-white">PubMat</li>
                 </ul>
               </div>
             </article>
@@ -428,56 +501,56 @@
           <div class="grid grid-4">
             <div class="skill-tile">
               <span class="icon-badge icon-badge-lavender">
-                <span class="material-symbols-outlined" aria-hidden="true">code</span>
+                <span class="nf-icon" aria-hidden="true">&#xf121;</span>
               </span>
               <span class="skill-name">Software Dev</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-butter">
-                <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+                <span class="nf-icon" aria-hidden="true">&#xe73c;</span>
               </span>
               <span class="skill-name">Python</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-blush">
-                <span class="material-symbols-outlined" aria-hidden="true">neurology</span>
+                <span class="nf-icon" aria-hidden="true">&#xf085;</span>
               </span>
               <span class="skill-name">AI Engineer</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-peach">
-                <span class="material-symbols-outlined" aria-hidden="true">palette</span>
+                <span class="nf-icon" aria-hidden="true">&#xf03e;</span>
               </span>
               <span class="skill-name">Graphics Design</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-lotus">
-                <span class="material-symbols-outlined" aria-hidden="true">brush</span>
+                <span class="nf-icon" aria-hidden="true">&#xf1fc;</span>
               </span>
               <span class="skill-name">Graphics Artist</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-butter">
-                <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+                <span class="nf-icon" aria-hidden="true">&#xf0a1;</span>
               </span>
               <span class="skill-name">PubMat</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-lavender">
-                <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+                <span class="nf-icon" aria-hidden="true">&#xf044;</span>
               </span>
               <span class="skill-name">Editorial Writing</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-blush">
-                <span class="material-symbols-outlined" aria-hidden="true">web</span>
+                <span class="nf-icon" aria-hidden="true">&#xf0ac;</span>
               </span>
               <span class="skill-name">HTML &amp; CSS</span>
             </div>
@@ -485,37 +558,109 @@
         </div>
       </section>
 
-      <!-- PANORAMIC EDITORIAL RIBBON 2 (Counter-Scrolling Ink Band) -->
+      <!-- PANORAMIC EDITORIAL RIBBON 2 (Auto-Scrolling Right Ink Band) -->
       <div class="panoramic-band panoramic-band-ink" aria-hidden="true">
-        <div class="panoramic-track" data-pan-speed="0.26" data-pan-base="-520">
-          <span class="panoramic-item">
-            <span>Code With Empathy</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Design With Clarity</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Build For Community</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>JPCS — CSPC Creatives</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Code With Empathy</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Design With Clarity</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
-          </span>
-          <span class="panoramic-item">
-            <span>Build For Community</span>
-            <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
-          </span>
+        <div class="panoramic-track panoramic-track-reverse">
+          <div class="panoramic-group">
+            <span class="panoramic-item">
+              <span>Code With Empathy</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Design With Clarity</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Build For Community</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>JPCS — CSPC Creatives</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Code With Empathy</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Design With Clarity</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Build For Community</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>JPCS — CSPC Creatives</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Code With Empathy</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Design With Clarity</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Build For Community</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>JPCS — CSPC Creatives</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+          </div>
+          <div class="panoramic-group">
+            <span class="panoramic-item">
+              <span>Code With Empathy</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Design With Clarity</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Build For Community</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>JPCS — CSPC Creatives</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Code With Empathy</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Design With Clarity</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Build For Community</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>JPCS — CSPC Creatives</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Code With Empathy</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#FACC15"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Design With Clarity</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>Build For Community</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C3C0FF"></path></svg>
+            </span>
+            <span class="panoramic-item">
+              <span>JPCS — CSPC Creatives</span>
+              <svg class="panoramic-glyph" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4" fill="#FACC15"></circle><circle cx="12" cy="4" r="3" fill="#FF4D81"></circle><circle cx="20" cy="12" r="3" fill="#FF4D81"></circle><circle cx="12" cy="20" r="3" fill="#FF4D81"></circle><circle cx="4" cy="12" r="3" fill="#FF4D81"></circle></svg>
+            </span>
+          </div>
         </div>
       </div>
 
@@ -531,7 +676,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-butter">
-                  <span class="material-symbols-outlined" aria-hidden="true">volunteer_activism</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf004;</span>
                 </span>
                 <span class="pill pill-blush">Verified</span>
               </div>
@@ -542,7 +687,7 @@
             <article class="card card-dashed">
               <div class="card-top">
                 <span class="icon-badge icon-badge-lavender">
-                  <span class="material-symbols-outlined" aria-hidden="true">hourglass_top</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf251;</span>
                 </span>
                 <span class="pill pill-lavender">In Progress</span>
               </div>
@@ -559,8 +704,8 @@
 
             <article class="card">
               <div class="card-top">
-                <span class="icon-badge icon-badge-lotus">
-                  <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+                <span class="icon-badge icon-badge-logo">
+                  <img src="res/jpcs-logo.jpg" alt="JPCS CSPC Chapter logo" width="44" height="44">
                 </span>
                 <span class="pill pill-butter">Current</span>
               </div>
@@ -572,8 +717,21 @@
 
             <article class="card">
               <div class="card-top">
-                <span class="icon-badge icon-badge-peach">
-                  <span class="material-symbols-outlined" aria-hidden="true">newspaper</span>
+                <span class="icon-badge icon-badge-logo">
+                  <img src="res/devcon.jpg" alt="DevCon Legazpi Chapter logo" width="44" height="44">
+                </span>
+                <span class="pill pill-butter">2026 – Current</span>
+              </div>
+              <h3 class="card-title">Creatives Volunteer</h3>
+              <p class="card-copy muted-text">
+                DevCon — Legazpi Chapter. Contributing visual assets, graphic design, and publicity materials for local developer community events.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-logo">
+                  <img src="res/Pamana%20logo.jpg" alt="PAMANA News logo" width="44" height="44">
                 </span>
                 <span class="pill pill-peach">2024 – 2026</span>
               </div>
@@ -588,53 +746,69 @@
         </div>
       </section>
 
-      <!-- MULTI-LAYER PANORAMIC BOTANICAL & BICOL HORIZON -->
+      <!-- MULTI-LAYER PANORAMIC LAKE BUHI & BOTANICAL HORIZON -->
       <div class="panoramic-horizon" aria-hidden="true">
         <div class="panoramic-horizon-inner">
-          <!-- Far Layer: Soft Clouds & Distant Peaks -->
+          <!-- Far Layer: Sun, Soft Clouds & Lake Buhi Crater Rim Hills -->
           <div class="panoramic-layer" data-pan-speed="-0.08" data-pan-base="60">
             <svg viewBox="0 0 1600 200" preserveAspectRatio="none" focusable="false">
-              <circle cx="210" cy="52" r="30" fill="#FACC15" stroke="#27171A" stroke-width="2.5"></circle>
-              <path d="M0 165 Q200 70 420 140 T880 120 T1320 145 T1600 110 L1600 200 L0 200 Z" fill="#E2DFFF" stroke="#463CDD" stroke-width="2.5"></path>
-              <path d="M560 155 L700 42 L840 155 Z" fill="#FFD9DE" stroke="#27171A" stroke-width="2.5"></path>
-              <path d="M674 63 L700 42 L726 63 Q700 76 674 63 Z" fill="#FFFFFF" stroke="#27171A" stroke-width="2"></path>
+              <circle cx="290" cy="48" r="28" fill="#FACC15" stroke="#27171A" stroke-width="2.5"></circle>
+              <path d="M980 42 Q1000 24 1028 32 Q1050 18 1076 34 Q1098 30 1106 46 L972 46 Z" fill="#FFFFFF" stroke="#27171A" stroke-width="2" opacity="0.88"></path>
+              <path d="M0 108 Q170 64 360 96 Q540 124 740 82 Q930 56 1120 98 Q1340 122 1600 78 L1600 118 L0 118 Z" fill="#E2DFFF" stroke="#463CDD" stroke-width="2.5"></path>
+              <path d="M0 116 Q210 92 430 112 Q680 126 940 100 Q1240 82 1600 110 L1600 124 L0 124 Z" fill="#FFD9DE" stroke="#27171A" stroke-width="2"></path>
             </svg>
           </div>
 
-          <!-- Mid Layer: Rolling Blush Hills & Floating Blooms -->
+          <!-- Mid Layer: Lake Buhi Calm Water, Reflections, Fish Cages & Bangka Boat -->
           <div class="panoramic-layer" data-pan-speed="0.14" data-pan-base="-160">
             <svg viewBox="0 0 1600 200" preserveAspectRatio="none" focusable="false">
-              <path d="M0 185 Q180 115 390 162 T820 148 T1240 168 T1600 135 L1600 200 L0 200 Z" fill="#FFD9DE" stroke="#27171A" stroke-width="2.5"></path>
-              <g transform="translate(310 132)">
-                <circle cx="0" cy="-12" r="9" fill="#FF4D81" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="11" cy="-3" r="9" fill="#FF4D81" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="7" cy="10" r="9" fill="#FF4D81" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="-7" cy="10" r="9" fill="#FF4D81" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="-11" cy="-3" r="9" fill="#FF4D81" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="0" cy="0" r="6" fill="#FACC15" stroke="#27171A" stroke-width="2"></circle>
+              <!-- Lake Buhi Water Basin -->
+              <rect x="0" y="112" width="1600" height="88" fill="#BAE6FD" stroke="#27171A" stroke-width="2.5"></rect>
+              <path d="M0 132 Q220 124 440 132 T880 132 T1320 132 T1600 132 L1600 200 L0 200 Z" fill="#93C5FD" opacity="0.55"></path>
+              <!-- Golden Sun Reflection on the Lake -->
+              <rect x="390" y="122" width="66" height="5" rx="2.5" fill="#FACC15" opacity="0.85"></rect>
+              <rect x="404" y="133" width="42" height="4" rx="2" fill="#FACC15" opacity="0.7"></rect>
+              <rect x="414" y="143" width="24" height="3.5" rx="1.75" fill="#FACC15" opacity="0.55"></rect>
+              <!-- Subtle Lake Buhi Bamboo Fish Cages (Baklad) -->
+              <g stroke="#27171A" stroke-width="1.8" opacity="0.72">
+                <line x1="1080" y1="104" x2="1080" y2="120"></line>
+                <line x1="1125" y1="104" x2="1125" y2="120"></line>
+                <line x1="1170" y1="104" x2="1170" y2="120"></line>
+                <line x1="1074" y1="111" x2="1176" y2="111"></line>
               </g>
-              <g transform="translate(1060 128)">
-                <circle cx="0" cy="-12" r="9" fill="#FACC15" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="11" cy="-3" r="9" fill="#FACC15" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="7" cy="10" r="9" fill="#FACC15" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="-7" cy="10" r="9" fill="#FACC15" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="-11" cy="-3" r="9" fill="#FACC15" stroke="#27171A" stroke-width="2"></circle>
-                <circle cx="0" cy="0" r="6" fill="#FFFFFF" stroke="#27171A" stroke-width="2"></circle>
+              <!-- Wooden Bangka (Outrigger Boat) -->
+              <g transform="translate(760 124)">
+                <path d="M-32 4 Q0 16 34 4 L24 12 Q0 18 -24 12 Z" fill="#FFDCC3" stroke="#27171A" stroke-width="2"></path>
+                <line x1="-18" y1="13" x2="22" y2="13" stroke="#27171A" stroke-width="1.6"></line>
+                <path d="M-4 4 L-4 -10 L12 0 Z" fill="#FF4D81" stroke="#27171A" stroke-width="1.8"></path>
               </g>
+              <!-- Gentle Water Ripples -->
+              <path d="M180 144 Q215 140 250 144 M610 152 Q650 148 690 152 M960 142 Q1005 138 1050 142 M1310 150 Q1350 146 1390 150" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.85"></path>
             </svg>
           </div>
 
-          <!-- Near Layer: Foreground Ink-Edged Meadows & Daisies -->
+          <!-- Near Layer: Foreground Lake Waves, Reeds & Floating Lotus Blossoms -->
           <div class="panoramic-layer" data-pan-speed="-0.22" data-pan-base="180">
             <svg viewBox="0 0 1600 200" preserveAspectRatio="none" focusable="false">
-              <path d="M0 195 Q250 148 520 180 T1060 172 T1600 185 L1600 200 L0 200 Z" fill="#FACC15" stroke="#27171A" stroke-width="3"></path>
-              <circle cx="480" cy="176" r="7" fill="#FF4D81" stroke="#27171A" stroke-width="2"></circle>
-              <circle cx="890" cy="174" r="7" fill="#463CDD" stroke="#27171A" stroke-width="2"></circle>
-              <circle cx="1280" cy="178" r="7" fill="#FF4D81" stroke="#27171A" stroke-width="2"></circle>
+              <path d="M0 166 Q180 152 360 166 T720 166 T1080 166 T1440 166 T1600 162 L1600 200 L0 200 Z" fill="#60A5FA" stroke="#27171A" stroke-width="2.5" opacity="0.78"></path>
+              <path d="M0 184 Q240 168 480 182 T960 180 T1440 184 L1600 182 L1600 200 L0 200 Z" fill="#FACC15" stroke="#27171A" stroke-width="2.5"></path>
+              <!-- Floating Lotus Blooms on Lake Buhi -->
+              <g transform="translate(320 162)">
+                <ellipse cx="0" cy="4" rx="18" ry="5" fill="#86EFAC" stroke="#27171A" stroke-width="1.8"></ellipse>
+                <circle cx="0" cy="-2" r="6" fill="#FF4D81" stroke="#27171A" stroke-width="1.8"></circle>
+                <circle cx="-7" cy="1" r="5" fill="#FFD9DE" stroke="#27171A" stroke-width="1.6"></circle>
+                <circle cx="7" cy="1" r="5" fill="#FFD9DE" stroke="#27171A" stroke-width="1.6"></circle>
+              </g>
+              <g transform="translate(1220 164)">
+                <ellipse cx="0" cy="4" rx="18" ry="5" fill="#86EFAC" stroke="#27171A" stroke-width="1.8"></ellipse>
+                <circle cx="0" cy="-2" r="6" fill="#FF4D81" stroke="#27171A" stroke-width="1.8"></circle>
+                <circle cx="-7" cy="1" r="5" fill="#FFD9DE" stroke="#27171A" stroke-width="1.6"></circle>
+                <circle cx="7" cy="1" r="5" fill="#FFD9DE" stroke="#27171A" stroke-width="1.6"></circle>
+              </g>
             </svg>
           </div>
 
-          <span class="panoramic-caption-badge">Camarines Sur • Bicol • Computing For Community</span>
+          <span class="panoramic-caption-badge">Lake Buhi • Camarines Sur • Computing For Community</span>
         </div>
       </div>
 
@@ -653,7 +827,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-lavender">
-                  <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf120;</span>
                 </span>
                 <span class="pill pill-lavender">Applied Field</span>
               </div>
@@ -666,7 +840,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-blush">
-                  <span class="material-symbols-outlined" aria-hidden="true">smart_toy</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf135;</span>
                 </span>
                 <span class="pill pill-blush">Emerging Tech</span>
               </div>
@@ -679,7 +853,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-butter">
-                  <span class="material-symbols-outlined" aria-hidden="true">design_services</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf0ad;</span>
                 </span>
                 <span class="pill pill-butter">Human-Centered</span>
               </div>
@@ -694,7 +868,7 @@
             <article class="card card-peach">
               <div class="card-top">
                 <span class="icon-badge icon-badge-white">
-                  <span class="material-symbols-outlined" aria-hidden="true">flood</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf043;</span>
                 </span>
                 <span class="pill pill-white">Local Need • Bicol</span>
               </div>
@@ -707,7 +881,7 @@
             <article class="card card-lavender">
               <div class="card-top">
                 <span class="icon-badge icon-badge-white">
-                  <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf0a1;</span>
                 </span>
                 <span class="pill pill-white">Local Need • Campus &amp; SMEs</span>
               </div>
@@ -735,7 +909,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-blush">
-                  <span class="material-symbols-outlined" aria-hidden="true">balance</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf24e;</span>
                 </span>
                 <span class="pill pill-blush">01 • Ethics</span>
               </div>
@@ -748,7 +922,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-butter">
-                  <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf132;</span>
                 </span>
                 <span class="pill pill-butter">02 • Citizenship</span>
               </div>
@@ -761,7 +935,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-lavender">
-                  <span class="material-symbols-outlined" aria-hidden="true">trending_up</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf201;</span>
                 </span>
                 <span class="pill pill-lavender">03 • Growth</span>
               </div>
@@ -796,19 +970,19 @@
             <article class="card">
               <ul class="info-list">
                 <li class="info-item">
-                  <span class="material-symbols-outlined" aria-hidden="true">badge</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf2c2;</span>
                   <span>Glaze Khirsten Lavapie</span>
                 </li>
                 <li class="info-item">
-                  <span class="material-symbols-outlined" aria-hidden="true">school</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf19d;</span>
                   <span>CSPC • BS Computer Science</span>
                 </li>
                 <li class="info-item">
-                  <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf0c0;</span>
                   <span>JPCS — CSPC Chapter</span>
                 </li>
                 <li class="info-item">
-                  <span class="material-symbols-outlined" aria-hidden="true">code</span>
+                  <span class="nf-icon" aria-hidden="true">&#xf09b;</span>
                   <a href="https://github.com/cerisedev" class="text-link" target="_blank" rel="noopener noreferrer">github.com/cerisedev</a>
                 </li>
               </ul>
@@ -843,9 +1017,10 @@
             </div>
 
             <button type="submit" class="btn btn-primary">
-              <span class="material-symbols-outlined btn-icon-yellow" aria-hidden="true">mail</span>
+              <span class="nf-icon btn-icon-yellow" aria-hidden="true">&#xf0e0;</span>
               <span>Send Message</span>
             </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </section>
@@ -885,7 +1060,105 @@
       var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
       var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal, .reveal-left, .reveal-right"));
       var panItems = Array.prototype.slice.call(document.querySelectorAll("[data-pan-speed]"));
+      var themeToggle = document.getElementById("theme-toggle");
+      var themeToggleIcon = document.getElementById("theme-toggle-icon");
+      var contactForm = document.querySelector(".contact-form");
+      var formStatus = document.getElementById("form-status");
       var ticking = false;
+
+      function syncThemeUI() {
+        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (themeToggle) {
+          themeToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+          var label = isDark ? "Switch to light mode" : "Switch to dark mode";
+          themeToggle.setAttribute("aria-label", label);
+          themeToggle.setAttribute("title", label);
+        }
+        if (themeToggleIcon) {
+          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+        }
+      }
+
+      if (themeToggle) {
+        syncThemeUI();
+        themeToggle.addEventListener("click", function () {
+          var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+          var nextTheme = isDark ? "light" : "dark";
+
+          function applyTheme() {
+            if (nextTheme === "dark") {
+              document.documentElement.setAttribute("data-theme", "dark");
+            } else {
+              document.documentElement.removeAttribute("data-theme");
+            }
+            try {
+              localStorage.setItem("theme", nextTheme);
+            } catch (e) {}
+            syncThemeUI();
+          }
+
+          if (prefersReduced) {
+            applyTheme();
+            return;
+          }
+
+          themeToggle.classList.add("is-toggling");
+          window.setTimeout(function () {
+            themeToggle.classList.remove("is-toggling");
+          }, 320);
+
+          if (typeof document.startViewTransition === "function") {
+            var rect = themeToggle.getBoundingClientRect();
+            var x = rect.left + rect.width * 0.5;
+            var y = rect.top + rect.height * 0.5;
+            var endRadius = Math.hypot(
+              Math.max(x, window.innerWidth - x),
+              Math.max(y, window.innerHeight - y)
+            );
+
+            var transition = document.startViewTransition(applyTheme);
+            transition.ready.then(function () {
+              document.documentElement.animate(
+                {
+                  clipPath: [
+                    "circle(0px at " + x + "px " + y + "px)",
+                    "circle(" + endRadius + "px at " + x + "px " + y + "px)"
+                  ]
+                },
+                {
+                  duration: 480,
+                  easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+                  pseudoElement: "::view-transition-new(root)"
+                }
+              );
+            });
+          } else {
+            document.documentElement.classList.add("theme-transitioning");
+            applyTheme();
+            window.setTimeout(function () {
+              document.documentElement.classList.remove("theme-transitioning");
+            }, 380);
+          }
+        });
+      }
+
+      function setActiveNav(id) {
+        var hasMatch = navLinks.some(function (link) {
+          return link.getAttribute("href") === "#" + id;
+        });
+        if (!hasMatch) {
+          return;
+        }
+        navLinks.forEach(function (link) {
+          var isMatch = link.getAttribute("href") === "#" + id;
+          link.classList.toggle("is-active", isMatch);
+          if (isMatch) {
+            link.setAttribute("aria-current", "page");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+      }
 
       function updateOnScroll() {
         var scrollTop = window.scrollY || document.documentElement.scrollTop;
@@ -894,6 +1167,10 @@
 
         if (progressBar) {
           progressBar.style.transform = "scaleX(" + ratio + ")";
+        }
+
+        if (scrollTop < 80) {
+          setActiveNav("top");
         }
 
         if (!prefersReduced) {
@@ -922,6 +1199,17 @@
       window.addEventListener("resize", requestTick, { passive: true });
       updateOnScroll();
 
+      if (contactForm && formStatus) {
+        contactForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var nameInput = document.getElementById("contact-name");
+          var senderName = nameInput && nameInput.value ? nameInput.value.trim() : "there";
+          formStatus.textContent = "Thanks, " + senderName + "! Your message was noted (static demo — reach out via GitHub anytime).";
+          formStatus.classList.add("is-visible");
+          contactForm.reset();
+        });
+      }
+
       if ("IntersectionObserver" in window) {
         var revealObserver = new IntersectionObserver(function (entries, obs) {
           entries.forEach(function (entry) {
@@ -939,16 +1227,7 @@
         var navObserver = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
-              var id = entry.target.getAttribute("id");
-              navLinks.forEach(function (link) {
-                var isMatch = link.getAttribute("href") === "#" + id;
-                link.classList.toggle("is-active", isMatch);
-                if (isMatch) {
-                  link.setAttribute("aria-current", "page");
-                } else {
-                  link.removeAttribute("aria-current");
-                }
-              });
+              setActiveNav(entry.target.getAttribute("id"));
             }
           });
         }, { rootMargin: "-35% 0px -55% 0px" });
