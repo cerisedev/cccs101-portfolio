@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Illustrated creative nodes placeholder">
+  <rect width="400" height="400" fill="#FFDCC3"/>
+  <!-- Connecting dashed lines -->
+  <line x1="105" y1="115" x2="290" y2="165" stroke="#27171A" stroke-width="4" stroke-dasharray="10 8"/>
+  <line x1="290" y1="165" x2="195" y2="285" stroke="#27171A" stroke-width="4" stroke-dasharray="10 8"/>
+  <line x1="105" y1="115" x2="195" y2="285" stroke="#27171A" stroke-width="4" stroke-dasharray="10 8"/>
+  <!-- Nodes -->
+  <circle cx="105" cy="115" r="34" fill="#FF4D81" stroke="#27171A" stroke-width="5"/>
+  <circle cx="290" cy="165" r="34" fill="#FACC15" stroke="#27171A" stroke-width="5"/>
+  <circle cx="195" cy="285" r="34" fill="#463CDD" stroke="#27171A" stroke-width="5"/>
+  <!-- Inner dots -->
+  <circle cx="105" cy="115" r="10" fill="#FFFFFF"/>
+  <circle cx="290" cy="165" r="10" fill="#27171A"/>
+  <circle cx="195" cy="285" r="10" fill="#FFFFFF"/>
+  <text x="200" y="365" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#4D2600">PHOTO SLOT: CREATIVES</text>
+</svg>

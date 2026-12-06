@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Illustrated coding workspace placeholder">
+  <rect width="400" height="400" fill="#E2DFFF"/>
+  <rect y="210" width="400" height="190" fill="#FFD9DE"/>
+  <line x1="0" y1="210" x2="400" y2="210" stroke="#27171A" stroke-width="4"/>
+  <!-- Decorative lotus flower -->
+  <g transform="translate(320 75)" opacity="0.9">
+    <circle cx="0" cy="-18" r="14" fill="#FF4D81" stroke="#27171A" stroke-width="3"/>
+    <circle cx="17" cy="-6" r="14" fill="#FF4D81" stroke="#27171A" stroke-width="3"/>
+    <circle cx="11" cy="14" r="14" fill="#FF4D81" stroke="#27171A" stroke-width="3"/>
+    <circle cx="-11" cy="14" r="14" fill="#FF4D81" stroke="#27171A" stroke-width="3"/>
+    <circle cx="-17" cy="-6" r="14" fill="#FF4D81" stroke="#27171A" stroke-width="3"/>
+    <circle cx="0" cy="0" r="10" fill="#FACC15" stroke="#27171A" stroke-width="3"/>
+  </g>
+  <!-- Laptop illustration -->
+  <g transform="translate(200 205) rotate(-5)">
+    <rect x="-105" y="-72" width="210" height="135" rx="10" fill="#FFFFFF" stroke="#27171A" stroke-width="6"/>
+    <rect x="-90" y="-56" width="180" height="102" rx="4" fill="#27171A"/>
+    <rect x="-74" y="-38" width="68" height="10" rx="3" fill="#FACC15"/>
+    <rect x="-74" y="-18" width="120" height="8" rx="3" fill="#FF4D81"/>
+    <rect x="-74" y="-2" width="94" height="8" rx="3" fill="#C3C0FF"/>
+    <rect x="-74" y="14" width="110" height="8" rx="3" fill="#FFDCC3"/>
+    <rect x="-125" y="63" width="250" height="16" rx="6" fill="#FACC15" stroke="#27171A" stroke-width="5"/>
+  </g>
+  <text x="200" y="362" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#5A4044">PHOTO SLOT: WORKSPACE</text>
+</svg>

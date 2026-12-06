@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Project preview placeholder for Publication and Editorial">
+  <rect width="640" height="360" fill="#FFD9DE"/>
+  <rect x="48" y="32" width="544" height="296" rx="8" fill="#FFFFFF" stroke="#27171A" stroke-width="4"/>
+  <rect x="80" y="64" width="210" height="28" rx="4" fill="#27171A"/>
+  <rect x="80" y="108" width="260" height="12" rx="3" fill="#B0004A"/>
+  <rect x="80" y="134" width="240" height="10" rx="3" fill="#E3BDC3"/>
+  <rect x="80" y="156" width="255" height="10" rx="3" fill="#E3BDC3"/>
+  <rect x="80" y="178" width="210" height="10" rx="3" fill="#E3BDC3"/>
+  <rect x="80" y="220" width="140" height="44" rx="6" fill="#FACC15" stroke="#27171A" stroke-width="3"/>
+  <rect x="376" y="64" width="184" height="224" rx="8" fill="#FFDCC3" stroke="#27171A" stroke-width="3"/>
+  <circle cx="468" cy="156" r="46" fill="#FF4D81" stroke="#27171A" stroke-width="3"/>
+  <circle cx="468" cy="156" r="16" fill="#FACC15" stroke="#27171A" stroke-width="3"/>
+  <text x="468" y="254" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#4D2600">PUBMAT / ZINE</text>
+</svg>
