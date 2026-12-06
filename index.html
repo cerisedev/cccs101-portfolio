@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Glaze Khirsten Lavapie — Aspiring Software Engineer, Python &amp; AI learner, and Creative Designer at Camarines Sur Polytechnic Colleges (CSPC).">
+  <meta name="description" content="Single-page portfolio of Glaze Khirsten Lavapie — Aspiring Software Engineer, Python &amp; AI learner, and Creative Designer at Camarines Sur Polytechnic Colleges (CSPC).">
   <title>Glaze Khirsten Lavapie — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +13,7 @@
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <div class="page-shell">
     <!-- Live Ambient Botanical Background -->
@@ -107,28 +108,30 @@
       </svg>
     </div>
 
-    <!-- Shared Header -->
+    <!-- Sticky Header & Single-Page Anchor Navigation -->
     <header class="site-header">
       <div class="container header-inner">
         <div class="brand-group">
-          <a href="index.html" class="brand-monogram" aria-label="Glaze Khirsten Lavapie Home">GL</a>
+          <a href="#top" class="brand-monogram" aria-label="Glaze Khirsten Lavapie Home">GL</a>
           <nav class="primary-nav" aria-label="Primary Navigation">
-            <a href="index.html" class="nav-link" aria-current="page">Home</a>
-            <a href="about.html" class="nav-link">About</a>
-            <a href="projects.html" class="nav-link">Projects</a>
-            <a href="domains.html" class="nav-link">Domains</a>
-            <a href="reflections.html" class="nav-link">Reflections</a>
-            <a href="contact.html" class="nav-link">Contact</a>
+            <a href="#top" class="nav-link is-active" aria-current="page">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#work" class="nav-link">Work</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#domains" class="nav-link">Domains</a>
+            <a href="#reflections" class="nav-link">Reflections</a>
           </nav>
         </div>
-        <a href="contact.html" class="btn btn-secondary header-cta">Let&#39;s Talk</a>
+        <a href="#contact" class="btn btn-secondary header-cta">Let&#39;s Talk</a>
       </div>
     </header>
 
-    <!-- Main Content -->
+    <!-- Main Single-Page Content -->
     <main id="main-content" class="site-main">
-      <!-- Hero Section -->
-      <section class="hero" aria-labelledby="hero-title">
+
+      <!-- 1. HERO SECTION -->
+      <section id="top" class="hero" aria-labelledby="hero-title">
         <div class="container-narrow hero-inner">
           <p class="eyebrow animate-enter">hello, i&#39;m Glaze Khirsten Lavapie — this is my</p>
 
@@ -158,33 +161,35 @@
           </h1>
 
           <div class="hero-actions animate-enter delay-4">
-            <a href="projects.html" class="btn btn-primary">
+            <a href="#projects" class="btn btn-primary">
               <span class="material-symbols-outlined btn-icon-yellow" aria-hidden="true">work</span>
               <span>See My Work</span>
             </a>
-            <a href="about.html" class="text-link">About Glaze</a>
+            <a href="#about" class="text-link">About Glaze</a>
           </div>
         </div>
       </section>
 
-      <!-- Snapshot Intro / Who I Am Preview -->
-      <section class="section section-bordered" aria-labelledby="intro-heading">
-        <div class="container">
+      <!-- 2. ABOUT SECTION -->
+      <section id="about" class="section section-bordered" aria-labelledby="about-heading">
+        <div class="container reveal">
+          <p class="eyebrow" style="margin-bottom: var(--space-lg);">about</p>
+
           <div class="about-grid">
             <div class="polaroid-wrap">
               <figure class="polaroid polaroid-left">
                 <div class="polaroid-tape" aria-hidden="true"></div>
                 <div class="polaroid-frame">
-                  <img src="assets/images/placeholder-workspace.svg" alt="Illustrated laptop coding workspace placeholder for Glaze" width="400" height="400">
+                  <img src="assets/images/placeholder-workspace.svg" alt="Illustrated coding workspace placeholder for Glaze" width="400" height="400">
                 </div>
                 <figcaption class="polaroid-caption">always building</figcaption>
               </figure>
             </div>
 
             <div class="about-center">
-              <h2 id="intro-heading" class="boxed-heading">who i am</h2>
+              <h2 id="about-heading" class="boxed-heading">who i am</h2>
               <p class="lead-text">
-                I am <strong>Glaze Khirsten Lavapie</strong>, an aspiring <strong>Software Engineer</strong> pursuing a Computer Science degree at <strong>Camarines Sur Polytechnic Colleges (CSPC)</strong>. I blend Python &amp; AI curiosity with graphic design and editorial storytelling.
+                I am <strong>Glaze Khirsten Lavapie</strong>, an aspiring <strong>Software Engineer</strong> pursuing a Bachelor of Science in Computer Science at <strong>Camarines Sur Polytechnic Colleges (CSPC)</strong>. I blend Python &amp; AI curiosity with graphic design and editorial storytelling.
               </p>
               <ul class="tag-list" aria-label="Core Focus Areas">
                 <li class="pill pill-butter">
@@ -215,15 +220,15 @@
         </div>
       </section>
 
-      <!-- Current & Featured Work -->
-      <section class="section section-bordered" aria-labelledby="work-heading">
-        <div class="container-narrow">
+      <!-- 3. WORK & ROLES SECTION -->
+      <section id="work" class="section section-bordered" aria-labelledby="work-heading">
+        <div class="container-narrow reveal">
           <div class="section-header">
             <div>
               <p class="script-label">experience</p>
               <h2 id="work-heading" class="section-heading">Work &amp; Roles</h2>
             </div>
-            <p class="eyebrow">Current &amp; Featured Highlights</p>
+            <p class="eyebrow">Current &amp; Featured Roles</p>
           </div>
 
           <div class="grid grid-3">
@@ -269,76 +274,457 @@
         </div>
       </section>
 
-      <!-- Explore the Portfolio Pages -->
-      <section class="section section-bordered section-tinted" aria-labelledby="explore-heading">
-        <div class="container-narrow">
+      <!-- 4. PROJECTS / CURATED ARTIFACT GALLERY -->
+      <section id="projects" class="section section-bordered section-tinted" aria-labelledby="projects-heading">
+        <div class="container-narrow reveal">
           <div class="section-header">
             <div>
-              <p class="script-label">chapters</p>
-              <h2 id="explore-heading" class="section-heading">Explore the Portfolio</h2>
+              <p class="script-label">curated gallery</p>
+              <h2 id="projects-heading" class="section-heading">Featured Projects</h2>
             </div>
-            <p class="eyebrow">CCCS 101 Curated Pages</p>
+            <p class="eyebrow">Code • AI • Creatives • Editorial</p>
           </div>
 
           <div class="grid grid-2">
+            <article class="card project-card">
+              <div class="project-media">
+                <img src="assets/images/placeholder-ai-project.svg" alt="Preview illustration for CCCS 101 Responsive Portfolio Website" width="640" height="360">
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="pill pill-butter">Web Engineering</span>
+                  <span class="eyebrow">2026</span>
+                </div>
+                <h3 class="card-title">CCCS 101 Personal Portfolio</h3>
+                <p class="card-copy muted-text">
+                  A responsive single-page portfolio built with semantic HTML5 and a single design-token stylesheet featuring live ambient botanical animations and WCAG-compliant contrast.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li class="pill pill-white">HTML5</li>
+                  <li class="pill pill-white">CSS3 Tokens</li>
+                  <li class="pill pill-white">Accessibility</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <div class="project-media">
+                <img src="assets/images/placeholder-ai-project.svg" alt="Preview illustration for Python Study Assistant Prototype" width="640" height="360">
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="pill pill-lavender">Python &amp; AI</span>
+                  <span class="eyebrow">In Progress</span>
+                </div>
+                <h3 class="card-title">Python Study &amp; Note Organizer</h3>
+                <p class="card-copy muted-text">
+                  A modular Python CLI utility exploring text preprocessing, keyword tagging, and structured study checklists to help CS students review lecture notes faster.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li class="pill pill-white">Python</li>
+                  <li class="pill pill-white">NLP Basics</li>
+                  <li class="pill pill-white">Automation</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <div class="project-media">
+                <img src="assets/images/placeholder-editorial.svg" alt="Preview illustration for JPCS CSPC Chapter PubMat Campaign" width="640" height="360">
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="pill pill-lotus">Creatives &amp; PubMat</span>
+                  <span class="eyebrow">JPCS – CSPC</span>
+                </div>
+                <h3 class="card-title">JPCS Visual Branding &amp; PubMat Suite</h3>
+                <p class="card-copy muted-text">
+                  Event posters, social announcements, and speaker cards crafted for the Junior Philippine Computer Society — CSPC Chapter with consistent typography and hierarchy.
+                </p>
+                <ul class="tag-list" aria-label="Skills used">
+                  <li class="pill pill-white">Graphic Design</li>
+                  <li class="pill pill-white">Visual Hierarchy</li>
+                  <li class="pill pill-white">PubMat</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <div class="project-media">
+                <img src="assets/images/placeholder-editorial.svg" alt="Preview illustration for PAMANA Student Publication" width="640" height="360">
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="pill pill-peach">Editorial Leadership</span>
+                  <span class="eyebrow">2024 – 2026</span>
+                </div>
+                <h3 class="card-title">PAMANA — Campus Publication</h3>
+                <p class="card-copy muted-text">
+                  Directed editorial planning, fact-checking workflows, and opinion columns as Editor-in-Chief and Editorial Writer at Mother Theresa Colegio De Iriga.
+                </p>
+                <ul class="tag-list" aria-label="Skills used">
+                  <li class="pill pill-white">Editorial Writing</li>
+                  <li class="pill pill-white">Leadership</li>
+                  <li class="pill pill-white">Layout</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SKILLS TOOLKIT -->
+      <section id="skills" class="section section-bordered" aria-labelledby="skills-heading">
+        <div class="container-narrow reveal">
+          <div class="section-header">
+            <div>
+              <p class="script-label">toolkit</p>
+              <h2 id="skills-heading" class="section-heading">Skills &amp; Capabilities</h2>
+            </div>
+            <p class="eyebrow">Engineering + Visual Craft</p>
+          </div>
+
+          <div class="grid grid-4">
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-lavender">
+                <span class="material-symbols-outlined" aria-hidden="true">code</span>
+              </span>
+              <span class="skill-name">Software Dev</span>
+            </div>
+
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-butter">
+                <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+              </span>
+              <span class="skill-name">Python</span>
+            </div>
+
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-blush">
+                <span class="material-symbols-outlined" aria-hidden="true">neurology</span>
+              </span>
+              <span class="skill-name">AI Engineer</span>
+            </div>
+
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-peach">
+                <span class="material-symbols-outlined" aria-hidden="true">palette</span>
+              </span>
+              <span class="skill-name">Graphics Design</span>
+            </div>
+
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-lotus">
+                <span class="material-symbols-outlined" aria-hidden="true">brush</span>
+              </span>
+              <span class="skill-name">Graphics Artist</span>
+            </div>
+
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-butter">
+                <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+              </span>
+              <span class="skill-name">PubMat</span>
+            </div>
+
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-lavender">
+                <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>
+              </span>
+              <span class="skill-name">Editorial Writing</span>
+            </div>
+
+            <div class="skill-tile">
+              <span class="icon-badge icon-badge-blush">
+                <span class="material-symbols-outlined" aria-hidden="true">web</span>
+              </span>
+              <span class="skill-name">HTML &amp; CSS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CERTIFICATIONS & AFFILIATIONS -->
+      <section id="credentials" class="section section-bordered section-tinted" aria-labelledby="credentials-heading">
+        <div class="container-narrow split-5-7 reveal">
+          <div class="grid">
+            <div>
+              <p class="script-label">credentials</p>
+              <h2 id="credentials-heading" class="section-heading">Certifications</h2>
+            </div>
+
             <article class="card">
               <div class="card-top">
-                <span class="icon-badge icon-badge-lavender">
-                  <span class="material-symbols-outlined" aria-hidden="true">folder_special</span>
+                <span class="icon-badge icon-badge-butter">
+                  <span class="material-symbols-outlined" aria-hidden="true">volunteer_activism</span>
                 </span>
-                <span class="pill pill-lavender">Gallery</span>
+                <span class="pill pill-blush">Verified</span>
               </div>
-              <h3 class="card-title">Curated Projects</h3>
+              <h3 class="card-title">SFA Volunteer</h3>
+              <p class="card-copy muted-text">Recognized volunteer service supporting student-led initiatives and community coordination.</p>
+            </article>
+
+            <article class="card card-dashed">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-lavender">
+                  <span class="material-symbols-outlined" aria-hidden="true">hourglass_top</span>
+                </span>
+                <span class="pill pill-lavender">In Progress</span>
+              </div>
+              <h3 class="card-title">Python &amp; AI Tracks</h3>
+              <p class="card-copy muted-text">Ongoing coursework and hands-on certification tracks in Python programming and foundational AI.</p>
+            </article>
+          </div>
+
+          <div class="grid">
+            <div>
+              <p class="script-label">community</p>
+              <h2 class="section-heading">Affiliations</h2>
+            </div>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-lotus">
+                  <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+                </span>
+                <span class="pill pill-butter">Current</span>
+              </div>
+              <h3 class="card-title">Committee in Creatives</h3>
               <p class="card-copy muted-text">
-                Browse software prototypes, Python explorations, JPCS PubMat designs, and editorial publication artifacts.
+                Junior Philippine Computer Society — CSPC Chapter. Producing publication materials, visual identity kits, and event graphics.
               </p>
-              <a href="projects.html" class="text-link">View Projects</a>
             </article>
 
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-peach">
-                  <span class="material-symbols-outlined" aria-hidden="true">hub</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">newspaper</span>
                 </span>
-                <span class="pill pill-peach">Applied Computing</span>
+                <span class="pill pill-peach">2024 – 2026</span>
               </div>
-              <h3 class="card-title">Domains &amp; Local Need</h3>
+              <h3 class="card-title">PAMANA — Mother Theresa Colegio De Iriga</h3>
+              <p class="card-copy muted-text">Led campus journalism, editorial direction, and publication design across two academic terms.</p>
+              <ul class="tag-list">
+                <li class="pill pill-butter">Editor-in-Chief (2025–2026)</li>
+                <li class="pill pill-blush">Editorial Writer (2024–2025)</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. DOMAINS, EMERGING TECH & LOCAL NEED -->
+      <section id="domains" class="section section-bordered" aria-labelledby="domains-heading">
+        <div class="container-narrow reveal">
+          <div class="section-header">
+            <div>
+              <p class="script-label">computing in context</p>
+              <h2 id="domains-heading" class="section-heading">Domains, Emerging Tech &amp; Local Need</h2>
+            </div>
+            <p class="eyebrow">Applied CS • AI • Bicol Impact</p>
+          </div>
+
+          <div class="grid grid-3" style="margin-bottom: var(--space-lg);">
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-lavender">
+                  <span class="material-symbols-outlined" aria-hidden="true">terminal</span>
+                </span>
+                <span class="pill pill-lavender">Applied Field</span>
+              </div>
+              <h3 class="card-title">Software Engineering</h3>
               <p class="card-copy muted-text">
-                Applied fields, emerging AI technologies, and how computing can solve real challenges in Bicol and CSPC.
+                Modular problem-solving, Git version control, clean documentation, and maintainable code architecture.
               </p>
-              <a href="domains.html" class="text-link">Explore Domains</a>
             </article>
 
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-blush">
-                  <span class="material-symbols-outlined" aria-hidden="true">auto_stories</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">smart_toy</span>
                 </span>
-                <span class="pill pill-blush">Notebook</span>
+                <span class="pill pill-blush">Emerging Tech</span>
               </div>
-              <h3 class="card-title">Ethics &amp; Reflections</h3>
+              <h3 class="card-title">Small &amp; Assistive AI</h3>
               <p class="card-copy muted-text">
-                Thoughts on responsible AI, digital citizenship, and my growth from editorial writing into Computer Science.
+                Lightweight Python and AI tools that support offline learning and localized study workflows on student laptops.
               </p>
-              <a href="reflections.html" class="text-link">Read Reflections</a>
             </article>
 
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-butter">
-                  <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">design_services</span>
                 </span>
-                <span class="pill pill-butter">Collaborate</span>
+                <span class="pill pill-butter">Human-Centered</span>
               </div>
-              <h3 class="card-title">Let&#39;s Connect</h3>
+              <h3 class="card-title">Inclusive Visual Craft</h3>
               <p class="card-copy muted-text">
-                Open to software engineering internships, Python &amp; AI collaborations, and creative design projects.
+                Applying graphic design, editorial hierarchy, and WCAG standards so web tools load fast and stay readable.
               </p>
-              <a href="contact.html" class="text-link">Get in Touch</a>
+            </article>
+          </div>
+
+          <div class="grid grid-2">
+            <article class="card card-peach">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-white">
+                  <span class="material-symbols-outlined" aria-hidden="true">flood</span>
+                </span>
+                <span class="pill pill-white">Local Need • Bicol</span>
+              </div>
+              <h3 class="card-title">Typhoon &amp; Campus Advisory Clarity</h3>
+              <p class="card-copy">
+                Fast-loading, mobile-first advisory hubs with clear typography and offline-friendly summaries can help Camarines Sur students and families stay informed during severe weather.
+              </p>
+            </article>
+
+            <article class="card card-lavender">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-white">
+                  <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+                </span>
+                <span class="pill pill-white">Local Need • Campus &amp; SMEs</span>
+              </div>
+              <h3 class="card-title">Accessible Digital Publishing &amp; Automation</h3>
+              <p class="card-copy">
+                Pairing Python automation with clean design templates helps student organizations like JPCS, campus publications, and local businesses in Nabua and Iriga communicate clearly.
+              </p>
             </article>
           </div>
         </div>
       </section>
+
+      <!-- 8. REFLECTIONS: ETHICS, DIGITAL CITIZENSHIP & GROWTH -->
+      <section id="reflections" class="section section-bordered section-tinted" aria-labelledby="reflections-heading">
+        <div class="container-narrow reveal">
+          <div class="section-header">
+            <div>
+              <p class="script-label">editorial notebook</p>
+              <h2 id="reflections-heading" class="section-heading">Ethics, Digital Citizenship &amp; Growth</h2>
+            </div>
+            <p class="eyebrow">Values in Computing</p>
+          </div>
+
+          <div class="grid grid-3" style="margin-bottom: var(--space-lg);">
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-blush">
+                  <span class="material-symbols-outlined" aria-hidden="true">balance</span>
+                </span>
+                <span class="pill pill-blush">01 • Ethics</span>
+              </div>
+              <h3 class="card-title">Responsible AI &amp; Honest Code</h3>
+              <p class="card-copy muted-text">
+                Verify AI outputs, protect user privacy, and credit open-source work and visual creators transparently.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-butter">
+                  <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                </span>
+                <span class="pill pill-butter">02 • Citizenship</span>
+              </div>
+              <h3 class="card-title">Truth &amp; Accessibility</h3>
+              <p class="card-copy muted-text">
+                Carry campus journalism rigor from PAMANA into digital spaces: fact-check claims and design for every ability.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="icon-badge icon-badge-lavender">
+                  <span class="material-symbols-outlined" aria-hidden="true">trending_up</span>
+                </span>
+                <span class="pill pill-lavender">03 • Growth</span>
+              </div>
+              <h3 class="card-title">Bridging Design &amp; Code</h3>
+              <p class="card-copy muted-text">
+                Both editorial storytelling and software engineering share one core discipline: organizing complexity for humans.
+              </p>
+            </article>
+          </div>
+
+          <blockquote class="pull-quote">
+            <p>
+              &ldquo;Good software is like good editorial work: every detail is intentional, accessible, and written for the human on the other side of the screen.&rdquo;
+            </p>
+            <cite>— Glaze Khirsten Lavapie, CSPC Computer Science</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- 9. CONTACT SECTION -->
+      <section id="contact" class="section section-bordered section-blush" aria-labelledby="contact-heading">
+        <div class="container-narrow contact-grid reveal">
+          <div class="grid">
+            <div>
+              <p class="script-label">say hello</p>
+              <h2 id="contact-heading" class="section-heading">Let&#39;s Connect</h2>
+              <p class="card-copy" style="margin-top: var(--space-sm);">
+                Open to software engineering internships, Python &amp; AI builds, and creative design collaborations.
+              </p>
+            </div>
+
+            <article class="card">
+              <ul class="info-list">
+                <li class="info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">badge</span>
+                  <span>Glaze Khirsten Lavapie</span>
+                </li>
+                <li class="info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">school</span>
+                  <span>CSPC • BS Computer Science</span>
+                </li>
+                <li class="info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+                  <span>JPCS — CSPC Chapter</span>
+                </li>
+                <li class="info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">code</span>
+                  <a href="https://github.com/cerisedev" class="text-link" target="_blank" rel="noopener noreferrer">github.com/cerisedev</a>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <form class="contact-form" action="#contact" method="get">
+            <div class="field">
+              <label for="contact-name">Your Name</label>
+              <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Alex Rivera">
+            </div>
+
+            <div class="field">
+              <label for="contact-email">Email Address</label>
+              <input id="contact-email" name="email" type="email" required autocomplete="email" placeholder="hello@company.com">
+            </div>
+
+            <div class="field">
+              <label for="contact-topic">Topic</label>
+              <select id="contact-topic" name="topic">
+                <option value="software">Software &amp; AI Collaboration</option>
+                <option value="creatives">Creatives &amp; PubMat Design</option>
+                <option value="internship">Internship / Opportunity</option>
+                <option value="general">General Hello</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="3" required placeholder="Let's build something together..."></textarea>
+              <span class="field-hint">Static portfolio demo form — you can also reach me via GitHub.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              <span class="material-symbols-outlined btn-icon-yellow" aria-hidden="true">mail</span>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
     </main>
 
     <!-- Shared Footer -->
@@ -350,15 +736,81 @@
         </div>
 
         <nav class="footer-nav" aria-label="Footer Navigation">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="projects.html">Projects</a>
-          <a href="domains.html">Domains</a>
-          <a href="reflections.html">Reflections</a>
-          <a href="contact.html">Contact</a>
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#domains">Domains</a>
+          <a href="#reflections">Reflections</a>
+          <a href="#contact">Contact</a>
         </nav>
       </div>
     </footer>
   </div>
+
+  <!-- Progressive Enhancement: Scroll Progress, Section Reveals & Active Nav -->
+  <script>
+    (function () {
+      document.documentElement.classList.add("js-enabled");
+
+      var progressBar = document.getElementById("scroll-progress");
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll(".primary-nav .nav-link"));
+      var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
+      var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+
+      function updateProgress() {
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = docHeight > 0 ? Math.min(Math.max(scrollTop / docHeight, 0), 1) : 0;
+        if (progressBar) {
+          progressBar.style.transform = "scaleX(" + ratio + ")";
+        }
+      }
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+
+      if ("IntersectionObserver" in window) {
+        var revealObserver = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        reveals.forEach(function (el) {
+          revealObserver.observe(el);
+        });
+
+        var navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = entry.target.getAttribute("id");
+              navLinks.forEach(function (link) {
+                var isMatch = link.getAttribute("href") === "#" + id;
+                link.classList.toggle("is-active", isMatch);
+                if (isMatch) {
+                  link.setAttribute("aria-current", "page");
+                } else {
+                  link.removeAttribute("aria-current");
+                }
+              });
+            }
+          });
+        }, { rootMargin: "-35% 0px -55% 0px" });
+
+        sections.forEach(function (section) {
+          navObserver.observe(section);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add("is-visible");
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
