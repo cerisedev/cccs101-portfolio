@@ -160,6 +160,37 @@ ol {
   outline-offset: 3px;
 }
 
+/* Anchor Offset for Sticky Header */
+section[id] {
+  scroll-margin-top: 5.25rem;
+}
+
+/* Scroll Progress Indicator */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-lotus-blossom), var(--color-butter-yellow), var(--color-tertiary));
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+/* Progressive Scroll-Reveal Animations */
+.js-enabled .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 560ms var(--ease-snappy), transform 560ms var(--ease-snappy);
+}
+
+.js-enabled .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 /* Skip Link */
 .skip-link {
   position: absolute;
@@ -674,7 +705,8 @@ ol {
   transform: translateY(-1px);
 }
 
-.nav-link[aria-current="page"] {
+.nav-link[aria-current="page"],
+.nav-link.is-active {
   background-color: var(--color-butter-yellow);
   color: var(--color-on-butter-yellow);
   border-color: var(--color-ink);
@@ -1549,6 +1581,11 @@ ol {
 
   .ambient-garden .petal {
     display: none;
+  }
+
+  .js-enabled .reveal {
+    opacity: 1;
+    transform: none;
   }
 
   *,
