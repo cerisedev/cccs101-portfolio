@@ -45,6 +45,10 @@ All visual styling lives in **[css/style.css](css/style.css)** with `:root` desi
 
 - **Palette:** Warm notebook paper (`#FFF8F7`), ink (`#27171A`), lotus blossom (`#FF4D81`), butter yellow (`#FACC15`), deep indigo (`#463CDD`), and primary crimson (`#B0004A`).
 - **Live Ambient Botanical Background:** Non-interactive (`pointer-events: none`) inline SVG lotus blossoms, daisies, drifting petals, and editorial sparkles animated with GPU-friendly CSS keyframes.
+- **Panoramic Scroll Animations:**
+  - Counter-scrolling butter-yellow and ink editorial ribbons driven by vertical scroll via `requestAnimationFrame` (`translate3d`).
+  - A 3-layer parallax SVG **Camarines Sur / Bicol Botanical Horizon** panorama gliding at independent depths between Credentials and Domains.
+  - A panoramic watermark track behind Featured Projects paired with directional left/right card reveals (`reveal-left` / `reveal-right`).
 - **Scroll Experience:** Top reading-progress bar, IntersectionObserver scroll-reveal transitions, sticky header with live active-section highlighting, and `scroll-margin-top` offset for clean anchor jumps.
 - **Accessibility:** Skip link, semantic landmarks, WCAG AA contrast, responsive down to `320px`, and full `@media (prefers-reduced-motion: reduce)` support.
 
