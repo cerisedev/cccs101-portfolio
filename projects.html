@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curated artifact gallery of Glaze Khirsten Lavapie across computational thinking, systems and CLI, networking and security, and web development.">
+  <title>Projects — Glaze Khirsten Lavapie | CCCS 101 E-Portfolio</title>
+  <link rel="icon" type="image/webp" href="assets/images/ceresedev-logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Pacifico&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/jetbrainsmono-nfm.css">
+  <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Ambient Botanical Background -->
+    <div class="ambient-garden" aria-hidden="true">
+      <svg class="botanical bloom-top-left" viewBox="0 0 120 120">
+        <g transform="translate(60 60)">
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(60)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(120)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(180)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(240)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(300)"></ellipse>
+          <circle cx="0" cy="0" r="14" fill="#FACC15" stroke="#27171A" stroke-width="2.5"></circle>
+        </g>
+      </svg>
+
+      <svg class="botanical bloom-bottom-right" viewBox="0 0 120 120">
+        <g transform="translate(60 60)">
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(72)"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(144)"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(216)"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(288)"></ellipse>
+          <circle cx="0" cy="0" r="13" fill="#FACC15" stroke="#27171A" stroke-width="2.5"></circle>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Shared Header & Six-Link Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-group">
+          <a href="index.html" class="brand-monogram" aria-label="CereseDev — Glaze Khirsten Lavapie Home">
+            <img src="assets/images/ceresedev-logo.webp" alt="CereseDev GL monogram logo" width="44" height="44">
+          </a>
+          <nav class="primary-nav" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+            <a href="domains.html" class="nav-link">Domains</a>
+            <a href="reflections.html" class="nav-link">Reflections</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+          </nav>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <!-- PAGE HERO -->
+      <section class="page-hero" aria-labelledby="projects-page-title">
+        <div class="container-narrow page-hero-inner">
+          <p class="eyebrow">Curated Artifact Gallery</p>
+          <h1 id="projects-page-title" class="page-hero-title">Projects &amp; Computing Artifacts</h1>
+          <p class="page-hero-lead">
+            Selected evidence from CCCS 101 and campus computing initiatives—paired with context and specific lessons learned across problem-solving, systems, networking, security, and web engineering.
+          </p>
+          <ul class="jump-links" aria-label="Jump to artifact section">
+            <li><a href="#computational-thinking" class="pill pill-butter">Computational Thinking</a></li>
+            <li><a href="#systems-cli" class="pill pill-lavender">Systems &amp; CLI</a></li>
+            <li><a href="#networking-security" class="pill pill-blush">Networking &amp; Security</a></li>
+            <li><a href="#web-development" class="pill pill-peach">Web Development</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SECTION 1: COMPUTATIONAL THINKING -->
+      <section id="computational-thinking" class="section section-bordered" aria-labelledby="ct-heading">
+        <div class="container-narrow">
+          <div class="section-header">
+            <div>
+              <p class="script-label">section 01</p>
+              <h2 id="ct-heading" class="section-heading">Computational Thinking</h2>
+            </div>
+            <p class="eyebrow">Decomposition • Flowchart • Pseudocode</p>
+          </div>
+
+          <div class="grid grid-2">
+            <!-- Artifact 1: Flowchart Image -->
+            <article class="card">
+              <h3 class="card-title">Typhoon Class-Suspension Advisory Flowchart</h3>
+              <p class="artifact-meta">Lab Exercise 1 • Flowchart Diagram • Decomposition &amp; Branching Logic</p>
+
+              <figure class="artifact-figure">
+                <img src="assets/images/flowchart-advisory-logic.svg" alt="Flowchart starting at START, inputting PAGASA wind signal level and rainfall warning, branching through two decision diamonds to set SUSPENDED, MONITOR LGU, or CLASSES NORMAL, then outputting a timestamped banner and ending." width="960" height="540">
+                <figcaption>Decision tree modeling how Camarines Sur college class advisories evaluate PAGASA wind signals and heavy rainfall alerts in priority order.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I decomposed official typhoon suspension guidelines into two ordered decision checks so the highest-risk conditions (Signal 2 or Red Rainfall) always trigger an automatic suspension before lower alerts are evaluated.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Checking conditions in strict severity order prevents conflicting outputs when both a wind signal and a rainfall warning are active at the same time.
+              </p>
+            </article>
+
+            <!-- Artifact 2: Pseudocode in pre/code -->
+            <article class="card">
+              <h3 class="card-title">Typhoon Advisory Classifier Algorithm</h3>
+              <p class="artifact-meta">Lab Exercise 1 • Structured Pseudocode • Conditionals &amp; Input Validation</p>
+
+              <figure class="artifact-figure">
+                <pre><code>ALGORITHM ClassifyAdvisory(signal, rainfall)
+  IF signal &lt; 0 OR signal &gt; 5 THEN
+    RETURN "ERROR: Invalid wind signal"
+  END IF
+
+  IF signal &gt;= 2 OR rainfall == "Red" THEN
+    status &lt;- "SUSPENDED"
+    note   &lt;- "All college levels automatic"
+  ELSE IF signal == 1 OR rainfall == "Orange" THEN
+    status &lt;- "MONITOR LGU"
+    note   &lt;- "Wait for Nabua &amp; CSPC memo"
+  ELSE
+    status &lt;- "CLASSES NORMAL"
+    note   &lt;- "Bring rain gear &amp; check updates"
+  END IF
+
+  OUTPUT status + " — " + note
+END ALGORITHM</code></pre>
+                <figcaption>Text-based pseudocode implementation of the advisory flowchart, adding boundary validation for wind signals outside 0–5.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I translated the visual flowchart into unambiguous pseudocode and added a guard clause at the top to catch out-of-range signal inputs before any advisory is published.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Writing pseudocode revealed an edge case my diagram missed—validating unexpected input values like negative numbers or values above 5 before branching.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: SYSTEMS & CLI -->
+      <section id="systems-cli" class="section section-bordered section-tinted" aria-labelledby="systems-heading">
+        <div class="container-narrow">
+          <div class="section-header">
+            <div>
+              <p class="script-label">section 02</p>
+              <h2 id="systems-heading" class="section-heading">Systems &amp; Command Line</h2>
+            </div>
+            <p class="eyebrow">Data Representation • Terminal • Git</p>
+          </div>
+
+          <div class="grid grid-2">
+            <!-- Artifact 3: Data Representation -->
+            <article class="card">
+              <h3 class="card-title">Binary, Hexadecimal &amp; Color Token Conversion</h3>
+              <p class="artifact-meta">Lab Exercise 2 • Data Representation • Base-2, Base-16 &amp; RGB Encoding</p>
+
+              <figure class="artifact-figure">
+                <pre><code>Primary Crimson Token: #B0004A
+  Red   (0xB0) = 176 (dec) = 10110000 (bin)
+  Green (0x00) =   0 (dec) = 00000000 (bin)
+  Blue  (0x4A) =  74 (dec) = 01001010 (bin)
+
+ASCII Initials: "GL"
+  'G' = 71 (dec) = 0x47 = 01000111 (bin)
+  'L' = 76 (dec) = 0x4C = 01001100 (bin)</code></pre>
+                <figcaption>Manual base conversions connecting my portfolio&#39;s primary CSS color token and initials to their 8-bit binary representations.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I converted the RGB channels of my portfolio&#39;s primary crimson color (<code>#B0004A</code>) and ASCII characters into decimal and 8-bit binary by hand, then verified each value using positional powers of two.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Each hexadecimal digit maps directly to exactly four binary bits (one nibble), which explains why web stylesheets use six hex characters to encode 24-bit color compactly.
+              </p>
+            </article>
+
+            <!-- Artifact 4: CLI & Git Workflow -->
+            <article class="card">
+              <h3 class="card-title">Command-Line File &amp; Git Release Workflow</h3>
+              <p class="artifact-meta">Lab Exercise 3 • Terminal &amp; Git • Shell Navigation &amp; Version Control</p>
+
+              <figure class="artifact-figure">
+                <pre><code># Verify lowercase paths and repository status
+find assets/images -maxdepth 2 -type f
+git status -sb
+
+# Stage, commit with conventional prefix, and tag
+git add projects.html css/style.css
+git commit -m "feat: add curated artifact gallery"
+git tag -a v1.0 -m "Final e-portfolio release"
+git push origin main --follow-tags</code></pre>
+                <figcaption>Shell and Git commands used to audit lowercase asset names, record atomic conventional commits, and publish an annotated release tag.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I managed all six portfolio pages, optimized image assets, and bug fixes from the terminal using conventional commit prefixes (<code>feat:</code>, <code>fix:</code>, <code>style:</code>, <code>docs:</code>) and annotated release tags.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Making small, single-purpose commits and checking filenames from the CLI catches case-sensitivity mismatches that break images on Linux-based GitHub Pages servers.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: NETWORKING & SECURITY -->
+      <section id="networking-security" class="section section-bordered" aria-labelledby="netsec-heading">
+        <div class="container-narrow">
+          <div class="section-header">
+            <div>
+              <p class="script-label">section 03</p>
+              <h2 id="netsec-heading" class="section-heading">Networking &amp; Security</h2>
+            </div>
+            <p class="eyebrow">OSI Model • Subnetting • Cyber Hygiene</p>
+          </div>
+
+          <div class="grid grid-2">
+            <!-- Artifact 5: Network Topology Image -->
+            <article class="card">
+              <h3 class="card-title">CSPC Lab Network Topology &amp; OSI Map</h3>
+              <p class="artifact-meta">Lab Exercise 3 • Network Diagram • LAN/WAN Architecture &amp; HTTPS</p>
+
+              <figure class="artifact-figure">
+                <img src="assets/images/network-topology-diagram.svg" alt="Network diagram showing two student PCs and an instructor laptop on subnet 192.168.10.0/24 wired to a Layer 2 lab switch, connected to a Layer 3 and 4 campus router with NAT and firewall, reaching GitHub Pages over DNS and TLS 1.3 HTTPS." width="960" height="540">
+                <figcaption>End-to-end packet path illustrating how a browser request from a campus lab workstation reaches my live GitHub Pages portfolio over HTTPS.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I mapped the devices between a student workstation and a public web server, labeling private RFC 1918 IP addresses, Layer 2 MAC switching, Layer 3 NAT routing, and Layer 7 DNS/TLS encryption.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Separating local switching (Layer 2) from routed firewall boundaries (Layers 3–4) lets campuses isolate internal lab machines while still serving encrypted HTTPS traffic on port 443.
+              </p>
+            </article>
+
+            <!-- Artifact 6: Cybersecurity Audit -->
+            <article class="card">
+              <h3 class="card-title">Student Account &amp; Phishing Defense Checklist</h3>
+              <p class="artifact-meta">Lab Exercise 3 • Security Audit • Authentication &amp; Threat Prevention</p>
+
+              <figure class="artifact-figure">
+                <ul class="evidence-list">
+                  <li><strong>Unique 16+ Character Passphrases:</strong> Replaced reused passwords across GitHub, email, and school portals using a password manager.</li>
+                  <li><strong>App-Based 2FA Enabled:</strong> Activated TOTP two-factor authentication on GitHub and stored offline recovery codes securely.</li>
+                  <li><strong>Phishing URL Verification:</strong> Inspect full domain names and TLS lock details before signing in, never clicking shortened scholarship links.</li>
+                  <li><strong>Zero PII in Public Repos:</strong> Audited HTML and Git history to ensure no student ID, home address, or phone number is published.</li>
+                </ul>
+                <figcaption>Four concrete security controls applied to my personal GitHub account and public e-portfolio repository.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I audited my own student developer workflow against common account-takeover and privacy risks, enabling TOTP 2FA on GitHub and scrubbing any sensitive metadata before pushing publicly.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Most security incidents on student accounts stem from password reuse and rushed clicks rather than advanced exploits, so habit-based controls like 2FA and domain checks prevent the highest-probability attacks.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 (OPTIONAL EXEMPLARY): WEB DEVELOPMENT -->
+      <section id="web-development" class="section section-bordered section-tinted" aria-labelledby="webdev-heading">
+        <div class="container-narrow">
+          <div class="section-header">
+            <div>
+              <p class="script-label">section 04 • bonus</p>
+              <h2 id="webdev-heading" class="section-heading">Web Development &amp; Visual Craft</h2>
+            </div>
+            <p class="eyebrow">Portfolio Evolution • Design Systems</p>
+          </div>
+
+          <div class="grid grid-2">
+            <!-- Artifact 7: Portfolio Evolution -->
+            <article class="card">
+              <h3 class="card-title">CCCS 101 Multi-Page E-Portfolio Architecture</h3>
+              <p class="artifact-meta">Final Project • Responsive Web Engineering • Semantic HTML5 &amp; CSS Tokens</p>
+
+              <figure class="artifact-figure">
+                <img src="assets/images/portfolio-preview.webp" alt="Desktop screenshot of Glaze Khirsten Lavapie's editorial notebook portfolio showing the header navigation, tilted framed hero title, and warm blush paper palette." width="1000" height="512">
+                <figcaption>Refactored from a single scrolling page into six accessible HTML5 pages powered by one external design-token stylesheet.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I refactored my initial single-page draft into six semantic pages sharing one navigation bar, converted 21 MB of raw PNG assets into web-ready WebP files under 110 KB, and removed all inline styles.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Adding <code>min-width: 0</code> to grid cards and wrapping wide tables in focusable scroll regions keeps complex layouts completely free of horizontal scrolling even at 320 px.
+              </p>
+            </article>
+
+            <!-- Artifact 8: JPCS Visual Design -->
+            <article class="card">
+              <h3 class="card-title">Halubilo 2026 — JPCS Event PubMat</h3>
+              <p class="artifact-meta">JPCS – CSPC Creatives • Graphic Design • Visual Hierarchy &amp; Contrast</p>
+
+              <figure class="artifact-figure">
+                <img src="assets/images/jpcs-halubilo-poster.webp" alt="Minecraft-inspired event publicity poster titled Halubilo 2026 designed for the Junior Philippine Computer Society CSPC Chapter." width="1000" height="1000">
+                <figcaption>Optimized 1000x1000 WebP export (108 KB) of my campus event poster, reduced from an 11 MB original PNG for fast mobile loading.</figcaption>
+              </figure>
+
+              <p class="artifact-detail">
+                <strong>What I did:</strong> I designed the visual hierarchy and themed layout for JPCS – CSPC&#39;s Halubilo 2026 student gathering, then compressed the final print-resolution artwork into a fast-loading WebP image for the web.
+              </p>
+              <p class="artifact-detail">
+                <strong>What I learned:</strong> Strong graphic design principles—clear typography hierarchy, focal contrast, and breathing room—translate directly into readable, accessible web interfaces.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-name">Glaze Khirsten Lavapie</p>
+          <p class="muted-text">CCCS 101 E-Portfolio • BS Computer Science 1B @ CSPC</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="domains.html">Domains</a>
+          <a href="reflections.html">Reflections</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var progressBar = document.getElementById("scroll-progress");
+      var themeToggle = document.getElementById("theme-toggle");
+      var themeToggleIcon = document.getElementById("theme-toggle-icon");
+
+      function syncThemeUI() {
+        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (themeToggle) {
+          themeToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+          var label = isDark ? "Switch to light mode" : "Switch to dark mode";
+          themeToggle.setAttribute("aria-label", label);
+          themeToggle.setAttribute("title", label);
+        }
+        if (themeToggleIcon) {
+          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+        }
+      }
+
+      if (themeToggle) {
+        syncThemeUI();
+        themeToggle.addEventListener("click", function () {
+          var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+          var nextTheme = isDark ? "light" : "dark";
+          if (!prefersReduced) {
+            document.documentElement.classList.add("theme-transitioning");
+          }
+          if (nextTheme === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          } else {
+            document.documentElement.removeAttribute("data-theme");
+          }
+          try { localStorage.setItem("theme", nextTheme); } catch (e) {}
+          syncThemeUI();
+          if (!prefersReduced) {
+            window.setTimeout(function () {
+              document.documentElement.classList.remove("theme-transitioning");
+            }, 380);
+          }
+        });
+      }
+
+      function updateProgress() {
+        if (!progressBar) return;
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = docHeight > 0 ? Math.min(Math.max(scrollTop / docHeight, 0), 1) : 0;
+        progressBar.style.transform = "scaleX(" + ratio + ")";
+      }
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+    })();
+  </script>
+</body>
+</html>
