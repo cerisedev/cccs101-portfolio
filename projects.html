@@ -99,7 +99,7 @@
 
       <!-- SECTION 1: COMPUTATIONAL THINKING -->
       <section id="computational-thinking" class="section section-bordered" aria-labelledby="ct-heading">
-        <div class="container-narrow">
+        <div class="container-narrow reveal">
           <div class="section-header">
             <div>
               <p class="script-label">section 01</p>
@@ -167,7 +167,7 @@ END ALGORITHM</code></pre>
 
       <!-- SECTION 2: SYSTEMS & CLI -->
       <section id="systems-cli" class="section section-bordered section-tinted" aria-labelledby="systems-heading">
-        <div class="container-narrow">
+        <div class="container-narrow reveal">
           <div class="section-header">
             <div>
               <p class="script-label">section 02</p>
@@ -233,7 +233,7 @@ git push origin main --follow-tags</code></pre>
 
       <!-- SECTION 3: NETWORKING & SECURITY -->
       <section id="networking-security" class="section section-bordered" aria-labelledby="netsec-heading">
-        <div class="container-narrow">
+        <div class="container-narrow reveal">
           <div class="section-header">
             <div>
               <p class="script-label">section 03</p>
@@ -289,7 +289,7 @@ git push origin main --follow-tags</code></pre>
 
       <!-- SECTION 4 (OPTIONAL EXEMPLARY): WEB DEVELOPMENT -->
       <section id="web-development" class="section section-bordered section-tinted" aria-labelledby="webdev-heading">
-        <div class="container-narrow">
+        <div class="container-narrow reveal">
           <div class="section-header">
             <div>
               <p class="script-label">section 04 • bonus</p>
@@ -337,6 +337,14 @@ git push origin main --follow-tags</code></pre>
           </div>
         </div>
       </section>
+
+      <!-- CONTINUOUS PAGE FLOW -->
+      <div class="page-flow">
+        <div class="container-narrow page-flow-inner">
+          <a href="about.html" class="page-flow-link">&#8592; Previous: About</a>
+          <a href="domains.html" class="page-flow-link page-flow-next">Next: Computing Domains &#8594;</a>
+        </div>
+      </div>
     </main>
 
     <!-- Shared Footer -->
@@ -361,8 +369,10 @@ git push origin main --follow-tags</code></pre>
 
   <script>
     (function () {
+      document.documentElement.classList.add("js-enabled");
       var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       var progressBar = document.getElementById("scroll-progress");
+      var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal, .reveal-left, .reveal-right"));
       var themeToggle = document.getElementById("theme-toggle");
       var themeToggleIcon = document.getElementById("theme-toggle-icon");
 
@@ -412,6 +422,20 @@ git push origin main --follow-tags</code></pre>
 
       window.addEventListener("scroll", updateProgress, { passive: true });
       updateProgress();
+
+      if ("IntersectionObserver" in window && !prefersReduced) {
+        var revealObserver = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+        reveals.forEach(function (el) { revealObserver.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add("is-visible"); });
+      }
     })();
   </script>
 </body>
