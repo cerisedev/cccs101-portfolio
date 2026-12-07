@@ -1046,6 +1046,7 @@ main section[id] {
 }
 
 .nav-link[aria-current="page"],
+.nav-link.active,
 .nav-link.is-active {
   background-color: var(--color-butter-yellow);
   color: var(--color-on-butter-yellow);
@@ -1113,20 +1114,6 @@ main section[id] {
     box-shadow 360ms ease,
     fill 360ms ease,
     stroke 360ms ease !important;
-}
-
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
-}
-
-::view-transition-old(root) {
-  z-index: 1;
-}
-
-::view-transition-new(root) {
-  z-index: 9999;
 }
 
 .header-cta {
@@ -1410,6 +1397,7 @@ main section[id] {
 }
 
 .card {
+  min-width: 0;
   background-color: var(--color-surface-lowest);
   border: var(--border-thick);
   border-radius: var(--radius-md);
@@ -1973,18 +1961,10 @@ main section[id] {
   .primary-nav {
     flex-wrap: nowrap;
     overflow-x: auto;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
     gap: 0.3rem;
     padding-block: 0.15rem;
-    padding-right: 1.25rem;
+    padding-right: 1rem;
     min-width: 0;
-    -webkit-mask-image: linear-gradient(to right, #000 86%, transparent 100%);
-    mask-image: linear-gradient(to right, #000 86%, transparent 100%);
-  }
-
-  .primary-nav::-webkit-scrollbar {
-    display: none;
   }
 
   .nav-link {
@@ -2282,6 +2262,330 @@ main section[id] {
 }
 
 /* --------------------------------------------------------------------------
+   15B. SIX-PAGE E-PORTFOLIO COMPONENTS (ARTIFACTS, TABLES, REFLECTIONS, ASIDE)
+   -------------------------------------------------------------------------- */
+.mb-lg {
+  margin-bottom: var(--space-lg);
+}
+
+.mt-sm {
+  margin-top: var(--space-sm);
+}
+
+.mt-md {
+  margin-top: var(--space-md);
+}
+
+.page-hero {
+  padding-block: clamp(2.25rem, 5vw, 3.75rem) clamp(1.75rem, 4vw, 2.75rem);
+  border-bottom: var(--border-thick);
+  background-color: var(--section-tinted-bg);
+}
+
+.page-hero-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.page-hero-title {
+  font-family: var(--font-poster);
+  font-size: var(--text-display);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--color-on-surface);
+  max-width: 24ch;
+}
+
+.page-hero-lead {
+  font-size: var(--text-lg);
+  line-height: 1.6;
+  color: var(--color-on-surface-variant);
+  max-width: 65ch;
+}
+
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+  list-style: none;
+  padding: 0;
+}
+
+/* Artifact Metadata, Figures & Code Blocks (Part B / Part E3) */
+.artifact-meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-primary);
+  background-color: var(--color-primary-container);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.65rem;
+  line-height: 1.45;
+  align-self: flex-start;
+}
+
+[data-theme="dark"] .artifact-meta {
+  color: var(--color-on-primary-container);
+  border-color: var(--color-primary);
+}
+
+figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.artifact-figure {
+  background-color: var(--color-surface-low);
+  border: var(--border-thick);
+  border-radius: var(--radius-md);
+  padding: var(--space-sm);
+  overflow: hidden;
+}
+
+.artifact-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  border: var(--border-thin);
+  background-color: var(--color-surface-lowest);
+}
+
+figcaption {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--color-on-surface-variant);
+  padding-inline: var(--space-xs);
+}
+
+pre {
+  margin: 0;
+  padding: var(--space-md);
+  background-color: var(--band-ink-bg);
+  color: var(--band-ink-fg);
+  border: var(--border-thick);
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  max-width: 100%;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  tab-size: 2;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+p code,
+li code,
+figcaption code {
+  background-color: var(--color-surface-container);
+  color: var(--color-primary);
+  padding: 0.1rem 0.35rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-outline-variant);
+}
+
+pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+}
+
+.artifact-detail {
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-on-surface);
+}
+
+.artifact-detail strong {
+  color: var(--color-primary);
+}
+
+/* Accessible Scrollable Data Tables (Part C3 / Part E3) */
+.table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  border: var(--border-thick);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-lowest);
+  box-shadow: var(--shadow-hard-sm);
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-sm);
+  line-height: 1.55;
+}
+
+caption {
+  padding: var(--space-md);
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-on-surface);
+  background-color: var(--color-surface-low);
+  border-bottom: var(--border-thick);
+}
+
+th,
+td {
+  padding: 0.85rem 1rem;
+  border-bottom: var(--border-thin);
+  vertical-align: top;
+  color: var(--color-on-surface);
+}
+
+thead th {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+tbody th[scope="row"] {
+  font-weight: 700;
+  background-color: var(--color-surface-low);
+  color: var(--color-on-surface);
+  width: 24%;
+}
+
+tbody tr:nth-child(even) td {
+  background-color: var(--color-surface);
+}
+
+tbody tr:last-child th,
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Reflections & Aside Sidebar Layout (Part C5 / Part D / Part E3) */
+.content-with-aside {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.content-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  min-width: 0;
+}
+
+.aside-card {
+  background-color: var(--color-surface-lowest);
+  border: var(--border-thick);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-hard-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.aside-card h2 {
+  font-size: var(--text-xl);
+  line-height: 1.25;
+  color: var(--color-on-surface);
+}
+
+.reflection {
+  background-color: var(--color-surface-lowest);
+  border: var(--border-thick);
+  border-left: 6px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-hard-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.reflection-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.reflection-stage h3 {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+}
+
+.reflection p {
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--color-on-surface);
+}
+
+.source-list,
+.commitment-list,
+.evidence-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.source-list li,
+.commitment-list li,
+.evidence-list li {
+  line-height: 1.6;
+  color: var(--color-on-surface);
+}
+
+.source-list cite {
+  font-style: italic;
+  font-weight: 600;
+}
+
+.local-need-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 768px) {
+  .local-need-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .content-with-aside {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+}
+
+/* --------------------------------------------------------------------------
    16. REDUCED MOTION ACCESSIBILITY
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
@@ -2312,7 +2616,12 @@ main section[id] {
 
   .panoramic-track,
   .panoramic-layer,
-  .panoramic-watermark {
+  .panoramic-watermark,
+  .card:hover,
+  .btn:hover,
+  .nav-link:hover,
+  .skill-tile:hover,
+  .polaroid:hover {
     transform: none !important;
   }
 
