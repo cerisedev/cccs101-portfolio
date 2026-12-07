@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Computing domains research by Glaze Khirsten Lavapie: disaster response, education, large language models benefit-risk analysis, and a Camarines Sur local technology need.">
+  <title>Domains — Glaze Khirsten Lavapie | CCCS 101 E-Portfolio</title>
+  <link rel="icon" type="image/webp" href="assets/images/ceresedev-logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Pacifico&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/jetbrainsmono-nfm.css">
+  <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Ambient Botanical Background -->
+    <div class="ambient-garden" aria-hidden="true">
+      <svg class="botanical bloom-top-left" viewBox="0 0 120 120">
+        <g transform="translate(60 60)">
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(60)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(120)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(180)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(240)"></ellipse>
+          <ellipse cx="0" cy="-26" rx="14" ry="24" fill="#FF4D81" stroke="#27171A" stroke-width="2.5" transform="rotate(300)"></ellipse>
+          <circle cx="0" cy="0" r="14" fill="#FACC15" stroke="#27171A" stroke-width="2.5"></circle>
+        </g>
+      </svg>
+
+      <svg class="botanical bloom-bottom-right" viewBox="0 0 120 120">
+        <g transform="translate(60 60)">
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(72)"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(144)"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(216)"></ellipse>
+          <ellipse cx="0" cy="-28" rx="15" ry="26" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5" transform="rotate(288)"></ellipse>
+          <circle cx="0" cy="0" r="13" fill="#FACC15" stroke="#27171A" stroke-width="2.5"></circle>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Shared Header & Six-Link Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-group">
+          <a href="index.html" class="brand-monogram" aria-label="CereseDev — Glaze Khirsten Lavapie Home">
+            <img src="assets/images/ceresedev-logo.webp" alt="CereseDev GL monogram logo" width="44" height="44">
+          </a>
+          <nav class="primary-nav" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="projects.html" class="nav-link">Projects</a>
+            <a href="domains.html" class="nav-link active" aria-current="page">Domains</a>
+            <a href="reflections.html" class="nav-link">Reflections</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+          </nav>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <!-- PAGE HERO -->
+      <section class="page-hero" aria-labelledby="domains-page-title">
+        <div class="container-narrow page-hero-inner">
+          <p class="eyebrow">Computing in Context</p>
+          <h1 id="domains-page-title" class="page-hero-title">Applied Fields, Emerging Tech &amp; Local Needs</h1>
+          <p class="page-hero-lead">
+            How computing supports disaster resilience and education in Bicol, what benefits and risks come with Large Language Models, and one concrete local technology need in Camarines Sur.
+          </p>
+          <ul class="jump-links" aria-label="Jump to domain section">
+            <li><a href="#applied-fields" class="pill pill-butter">Applied Fields</a></li>
+            <li><a href="#emerging-tech" class="pill pill-lavender">Emerging Technology</a></li>
+            <li><a href="#local-needs" class="pill pill-peach">Local Need</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- MAIN + ASIDE LAYOUT -->
+      <div class="section">
+        <div class="container content-with-aside">
+          <div class="content-main-col">
+
+            <!-- C1: APPLIED FIELDS -->
+            <section id="applied-fields" aria-labelledby="applied-heading">
+              <div class="section-header">
+                <div>
+                  <p class="script-label">computing beyond code</p>
+                  <h2 id="applied-heading" class="section-heading">Applied Fields Outside Computing</h2>
+                </div>
+              </div>
+
+              <div class="grid grid-2">
+                <article class="card">
+                  <div class="card-top">
+                    <span class="icon-badge icon-badge-peach">
+                      <span class="nf-icon" aria-hidden="true">&#xf043;</span>
+                    </span>
+                    <span class="pill pill-peach">Field 01</span>
+                  </div>
+                  <h3 class="card-title">Disaster Risk Reduction &amp; Response</h3>
+                  <p class="artifact-detail">
+                    <strong>What computing does:</strong> Automated weather stations, Doppler radar networks, and geographic information systems (GIS) turn raw rainfall and wind measurements into flood hazard maps and timed public warnings.
+                  </p>
+                  <p class="artifact-detail">
+                    <strong>Why it matters here:</strong> Camarines Sur sits along the Bicol typhoon corridor, where heavy rain rapidly raises water levels in the Bicol River Basin and near Lake Buhi. Early digital alerts give families, schools, and local disaster offices crucial hours to suspend classes and evacuate safely.
+                  </p>
+                </article>
+
+                <article class="card">
+                  <div class="card-top">
+                    <span class="icon-badge icon-badge-lavender">
+                      <span class="nf-icon" aria-hidden="true">&#xf19d;</span>
+                    </span>
+                    <span class="pill pill-lavender">Field 02</span>
+                  </div>
+                  <h3 class="card-title">Education &amp; Digital Publishing</h3>
+                  <p class="artifact-detail">
+                    <strong>What computing does:</strong> Learning management systems, lightweight web platforms, and accessible document formats distribute lessons, quizzes, and campus advisories to thousands of students simultaneously across desktop and mobile devices.
+                  </p>
+                  <p class="artifact-detail">
+                    <strong>Why it matters here:</strong> Many college students in Nabua, Iriga, and surrounding municipalities rely on prepaid mobile data and budget phones. Clean, low-bandwidth web pages and accessible campus publications let learners stay on track even when campus access is disrupted.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <!-- C2 & C3: EMERGING TECHNOLOGY + ACCESSIBLE TABLE -->
+            <section id="emerging-tech" aria-labelledby="emerging-heading">
+              <div class="section-header">
+                <div>
+                  <p class="script-label">emerging technology</p>
+                  <h2 id="emerging-heading" class="section-heading">Large Language Models (LLMs)</h2>
+                </div>
+              </div>
+
+              <article class="card mb-lg">
+                <h3 class="card-title">Plain-Language Overview</h3>
+                <p class="card-copy">
+                  Large Language Models (LLMs) are artificial intelligence systems trained on massive collections of text and code to predict the most likely next word or token in a sequence. Because they recognize statistical patterns across grammar, programming syntax, and explanations, they can draft text, summarize notes, and explain difficult computing concepts in plain language. However, LLMs do not truly understand facts or verify truth the way a human researcher does—they generate plausible-sounding answers based on patterns in their training data. When students and professionals pair LLMs with critical fact-checking, they become useful study tutors rather than replacements for real learning.
+                </p>
+              </article>
+
+              <h3 id="llm-table-heading" class="card-title mt-md mb-lg">Benefits and Risks of LLMs in Computing Education</h3>
+              <div class="table-scroll" tabindex="0" role="region" aria-labelledby="llm-table-heading">
+                <table>
+                  <caption>Comparison of Key Benefits and Risks of Large Language Models for First-Year CS Students</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Dimension</th>
+                      <th scope="col">Benefit</th>
+                      <th scope="col">Risk</th>
+                      <th scope="col">Responsible Practice</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Concept Tutoring</th>
+                      <td>Explains unfamiliar HTML, CSS, or algorithm steps on demand with simple analogies.</td>
+                      <td>Can hallucinate wrong syntax or outdated web standards with high confidence.</td>
+                      <td>Verify every answer against official W3C and MDN documentation.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Academic Integrity</th>
+                      <td>Helps brainstorm test cases and debug compiler or validator error messages faster.</td>
+                      <td>Copy-pasting AI output undermines real understanding and fails live code defense.</td>
+                      <td>Write and trace every line personally so you can explain it aloud.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Data Privacy</th>
+                      <td>Lightweight local models can assist offline without sending notes to cloud servers.</td>
+                      <td>Pasting private student data or credentials into public AI chats risks exposure.</td>
+                      <td>Never submit personal identifiers, passwords, or private records to AI tools.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- C4: LOCAL TECHNOLOGY NEED -->
+            <section id="local-needs" aria-labelledby="local-heading">
+              <div class="section-header">
+                <div>
+                  <p class="script-label">community focus • camarines sur</p>
+                  <h2 id="local-heading" class="section-heading">Local Need: Lightweight Typhoon &amp; Campus Advisory Hub</h2>
+                </div>
+              </div>
+
+              <div class="local-need-grid">
+                <article class="card card-peach">
+                  <h3 class="card-title">The need</h3>
+                  <p class="card-copy">
+                    During typhoons and heavy monsoon rains in Camarines Sur, class suspension memos and weather warnings are often posted as heavy image screenshots across scattered social media pages, which load slowly or fail to open on weak mobile data.
+                  </p>
+                </article>
+
+                <article class="card card-lavender">
+                  <h3 class="card-title">Who is affected</h3>
+                  <p class="card-copy">
+                    College commuters, student boarders, families in low-lying barangays, and campus staff who must decide early in the morning whether travel to school is safe under limited cellular signal.
+                  </p>
+                </article>
+
+                <article class="card card-butter">
+                  <h3 class="card-title">A computing solution</h3>
+                  <p class="card-copy">
+                    A static, mobile-first HTML5 advisory web page under 50 KB per load that displays verified text-only class status, timestamped PAGASA wind/rainfall signals, and emergency hotline links in high-contrast typography without heavy images or video.
+                  </p>
+                </article>
+
+                <article class="card card-blush">
+                  <h3 class="card-title">A risk to manage</h3>
+                  <p class="card-copy">
+                    If an unofficial site publishes unverified or outdated suspension notices, students could either travel into flooded routes or miss required exams. The hub must display an explicit timestamp, cite official LGU and college channels, and restrict updates to authorized editors.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- C5: SIDEBAR WITH SOURCES -->
+          <aside class="aside-card" aria-labelledby="sources-heading">
+            <h2 id="sources-heading">Credible Sources</h2>
+            <p class="muted-text">
+              Research references supporting the applied fields, LLM analysis, and accessibility standards on this page:
+            </p>
+            <ol class="source-list">
+              <li>
+                DOST-PAGASA. <cite>Tropical Cyclone Wind Signal &amp; Rainfall Warning System</cite>.
+                <a href="https://www.pagasa.dost.gov.ph/learning-tools/tropical-cyclone-wind-signal" class="text-link" target="_blank" rel="noopener noreferrer">pagasa.dost.gov.ph</a>
+              </li>
+              <li>
+                UNESCO (2023). <cite>Guidance for Generative AI in Education and Research</cite>.
+                <a href="https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research" class="text-link" target="_blank" rel="noopener noreferrer">unesco.org</a>
+              </li>
+              <li>
+                W3C Web Accessibility Initiative. <cite>Web Content Accessibility Guidelines (WCAG) 2.2</cite>.
+                <a href="https://www.w3.org/TR/WCAG22/" class="text-link" target="_blank" rel="noopener noreferrer">w3.org/TR/WCAG22</a>
+              </li>
+              <li>
+                Association for Computing Machinery. <cite>ACM Code of Ethics and Professional Conduct</cite>.
+                <a href="https://www.acm.org/code-of-ethics" class="text-link" target="_blank" rel="noopener noreferrer">acm.org/code-of-ethics</a>
+              </li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-name">Glaze Khirsten Lavapie</p>
+          <p class="muted-text">CCCS 101 E-Portfolio • BS Computer Science 1B @ CSPC</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="domains.html">Domains</a>
+          <a href="reflections.html">Reflections</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var progressBar = document.getElementById("scroll-progress");
+      var themeToggle = document.getElementById("theme-toggle");
+      var themeToggleIcon = document.getElementById("theme-toggle-icon");
+
+      function syncThemeUI() {
+        var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        if (themeToggle) {
+          themeToggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+          var label = isDark ? "Switch to light mode" : "Switch to dark mode";
+          themeToggle.setAttribute("aria-label", label);
+          themeToggle.setAttribute("title", label);
+        }
+        if (themeToggleIcon) {
+          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+        }
+      }
+
+      if (themeToggle) {
+        syncThemeUI();
+        themeToggle.addEventListener("click", function () {
+          var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+          var nextTheme = isDark ? "light" : "dark";
+          if (!prefersReduced) {
+            document.documentElement.classList.add("theme-transitioning");
+          }
+          if (nextTheme === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          } else {
+            document.documentElement.removeAttribute("data-theme");
+          }
+          try { localStorage.setItem("theme", nextTheme); } catch (e) {}
+          syncThemeUI();
+          if (!prefersReduced) {
+            window.setTimeout(function () {
+              document.documentElement.classList.remove("theme-transitioning");
+            }, 380);
+          }
+        });
+      }
+
+      function updateProgress() {
+        if (!progressBar) return;
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var ratio = docHeight > 0 ? Math.min(Math.max(scrollTop / docHeight, 0), 1) : 0;
+        progressBar.style.transform = "scaleX(" + ratio + ")";
+      }
+
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+    })();
+  </script>
+</body>
+</html>
