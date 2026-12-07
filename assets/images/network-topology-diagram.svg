@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="net-title net-desc">
+  <title id="net-title">Campus Computer Laboratory Network Topology and OSI Mapping</title>
+  <desc id="net-desc">Diagram connecting student lab workstations to a Layer 2 managed switch, a Layer 3 campus router with firewall and NAT, an ISP fiber gateway, and GitHub Pages HTTPS servers.</desc>
+
+  <!-- Background -->
+  <rect width="960" height="540" rx="14" fill="#FFF8F7" stroke="#27171A" stroke-width="3"/>
+  <text x="480" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#27171A">CSPC LAB NETWORK TOPOLOGY &amp; OSI LAYER MAP</text>
+
+  <!-- Zone 1: LAN -->
+  <rect x="36" y="70" width="440" height="360" rx="12" fill="#FFF0F1" stroke="#B0004A" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="56" y="96" font-family="sans-serif" font-size="13" font-weight="700" fill="#B0004A">LOCAL AREA NETWORK (192.168.10.0/24)</text>
+
+  <!-- Workstations -->
+  <rect x="60" y="122" width="160" height="68" rx="8" fill="#FFFFFF" stroke="#27171A" stroke-width="2.5"/>
+  <text x="140" y="149" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#27171A">Student PC 01</text>
+  <text x="140" y="168" text-anchor="middle" font-family="monospace" font-size="12" fill="#5A4044">192.168.10.11</text>
+
+  <rect x="60" y="218" width="160" height="68" rx="8" fill="#FFFFFF" stroke="#27171A" stroke-width="2.5"/>
+  <text x="140" y="245" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#27171A">Student PC 02</text>
+  <text x="140" y="264" text-anchor="middle" font-family="monospace" font-size="12" fill="#5A4044">192.168.10.12</text>
+
+  <rect x="60" y="314" width="160" height="68" rx="8" fill="#FFFFFF" stroke="#27171A" stroke-width="2.5"/>
+  <text x="140" y="341" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#27171A">Instructor Laptop</text>
+  <text x="140" y="360" text-anchor="middle" font-family="monospace" font-size="12" fill="#5A4044">192.168.10.20</text>
+
+  <!-- Cat6 Links to Switch -->
+  <line x1="220" y1="156" x2="296" y2="232" stroke="#27171A" stroke-width="2.5"/>
+  <line x1="220" y1="252" x2="296" y2="252" stroke="#27171A" stroke-width="2.5"/>
+  <line x1="220" y1="348" x2="296" y2="272" stroke="#27171A" stroke-width="2.5"/>
+
+  <!-- Managed Switch -->
+  <rect x="296" y="202" width="156" height="100" rx="10" fill="#FACC15" stroke="#27171A" stroke-width="2.5"/>
+  <text x="374" y="234" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#27171A">Lab Switch</text>
+  <text x="374" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#27171A">OSI Layer 2</text>
+  <text x="374" y="276" text-anchor="middle" font-family="monospace" font-size="11" fill="#27171A">MAC Forwarding</text>
+
+  <!-- Link Switch -> Router -->
+  <line x1="452" y1="252" x2="520" y2="252" stroke="#27171A" stroke-width="3"/>
+
+  <!-- Router + Firewall -->
+  <rect x="520" y="182" width="176" height="140" rx="10" fill="#E2DFFF" stroke="#463CDD" stroke-width="2.5"/>
+  <text x="608" y="214" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F0069">Campus Router</text>
+  <text x="608" y="234" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#463CDD">&amp; Stateful Firewall</text>
+  <text x="608" y="258" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#27171A">OSI Layers 3 &amp; 4</text>
+  <text x="608" y="278" text-anchor="middle" font-family="monospace" font-size="11" fill="#27171A">GW: 192.168.10.1</text>
+  <text x="608" y="298" text-anchor="middle" font-family="monospace" font-size="11" fill="#27171A">NAT + Port 443 Only</text>
+
+  <!-- Link Router -> Cloud -->
+  <line x1="696" y1="252" x2="754" y2="252" stroke="#B0004A" stroke-width="3" stroke-dasharray="6 4"/>
+
+  <!-- WAN / GitHub Pages -->
+  <rect x="754" y="168" width="170" height="168" rx="14" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5"/>
+  <text x="839" y="206" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#3F0016">Public Internet</text>
+  <text x="839" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#B0004A">GitHub Pages CDN</text>
+  <text x="839" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#27171A">OSI Layer 7</text>
+  <text x="839" y="278" text-anchor="middle" font-family="monospace" font-size="11" fill="#27171A">DNS + TLS 1.3</text>
+  <text x="839" y="298" text-anchor="middle" font-family="monospace" font-size="11" fill="#27171A">HTTPS (TCP 443)</text>
+
+  <!-- Footer Legend -->
+  <rect x="36" y="454" width="888" height="56" rx="10" fill="#27171A"/>
+  <text x="480" y="478" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#FACC15">PACKET JOURNEY: Browser Request &#8594; DNS Lookup &#8594; L2 Switch Frame &#8594; L3 NAT/Firewall &#8594; TLS 1.3 HTTPS Response</text>
+  <text x="480" y="498" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#FFFFFF">Security Controls: Private RFC 1918 subnetting, inbound firewall filtering, and encrypted HTTPS delivery</text>
+</svg>

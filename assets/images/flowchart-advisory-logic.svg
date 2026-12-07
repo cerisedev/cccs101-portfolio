@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="fc-title fc-desc">
+  <title id="fc-title">Typhoon Class-Suspension Advisory Decision Flowchart</title>
+  <desc id="fc-desc">Flowchart showing start, input of PAGASA wind signal and rainfall warning, three decision diamonds checking signal level and flood alert, process boxes setting advisory level, output of student banner, and end.</desc>
+
+  <!-- Notebook Paper Background -->
+  <rect width="960" height="540" rx="14" fill="#FFF8F7" stroke="#27171A" stroke-width="3"/>
+  <text x="480" y="38" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#27171A">FLOWCHART: TYPHOON CLASS-SUSPENSION ADVISORY LOGIC</text>
+
+  <!-- Arrowhead Marker -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#27171A"/>
+    </marker>
+  </defs>
+
+  <!-- Start Oval -->
+  <rect x="385" y="58" width="190" height="44" rx="22" fill="#FACC15" stroke="#27171A" stroke-width="2.5"/>
+  <text x="480" y="86" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#27171A">START</text>
+
+  <!-- Arrow Start -> Input -->
+  <line x1="480" y1="102" x2="480" y2="128" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Input Parallelogram -->
+  <polygon points="315,132 670,132 645,180 290,180" fill="#E2DFFF" stroke="#27171A" stroke-width="2.5"/>
+  <text x="480" y="153" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F0069">INPUT: signal_level (0-5),</text>
+  <text x="480" y="171" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0F0069">rainfall_warning (None / Yellow / Orange / Red)</text>
+
+  <!-- Arrow Input -> Decision 1 -->
+  <line x1="480" y1="180" x2="480" y2="206" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Decision 1 Diamond -->
+  <polygon points="480,210 610,256 480,302 350,256" fill="#FFD9DE" stroke="#B0004A" stroke-width="2.5"/>
+  <text x="480" y="252" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#3F0016">signal_level &gt;= 2</text>
+  <text x="480" y="270" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#3F0016">OR rainfall == Red?</text>
+
+  <!-- YES Branch (Left) -->
+  <line x1="350" y1="256" x2="258" y2="256" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="308" y="246" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#B0004A">YES</text>
+
+  <rect x="44" y="226" width="210" height="60" rx="8" fill="#B0004A" stroke="#27171A" stroke-width="2.5"/>
+  <text x="149" y="252" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">SET status = "SUSPENDED"</text>
+  <text x="149" y="271" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#FFD9DE">All College Levels (Automatic)</text>
+
+  <!-- NO Branch (Down to Decision 2) -->
+  <line x1="480" y1="302" x2="480" y2="332" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="498" y="322" text-anchor="start" font-family="sans-serif" font-size="12" font-weight="700" fill="#27171A">NO</text>
+
+  <!-- Decision 2 Diamond -->
+  <polygon points="480,336 610,378 480,420 350,378" fill="#FFDCC3" stroke="#904D00" stroke-width="2.5"/>
+  <text x="480" y="374" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#4D2600">signal_level == 1</text>
+  <text x="480" y="392" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#4D2600">OR rainfall == Orange?</text>
+
+  <!-- YES Branch (Right) -->
+  <line x1="610" y1="378" x2="694" y2="378" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="650" y="368" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#904D00">YES</text>
+
+  <rect x="698" y="348" width="222" height="60" rx="8" fill="#FACC15" stroke="#27171A" stroke-width="2.5"/>
+  <text x="809" y="374" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#27171A">SET status = "MONITOR LGU"</text>
+  <text x="809" y="393" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#27171A">Await Nabua / CSPC Memo</text>
+
+  <!-- NO Branch (Down to Normal Process) -->
+  <line x1="480" y1="420" x2="480" y2="444" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="498" y="437" text-anchor="start" font-family="sans-serif" font-size="12" font-weight="700" fill="#27171A">NO</text>
+
+  <rect x="355" y="448" width="250" height="36" rx="8" fill="#FFFFFF" stroke="#27171A" stroke-width="2.5"/>
+  <text x="480" y="471" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#27171A">SET status = "CLASSES NORMAL"</text>
+
+  <!-- Merge Paths to Output & End -->
+  <polyline points="149,286 149,508 320,508" fill="none" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <polyline points="809,408 809,508 640,508" fill="none" stroke="#27171A" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="484" x2="480" y2="490" stroke="#27171A" stroke-width="2.5"/>
+
+  <!-- Output & End Pill -->
+  <rect x="324" y="492" width="312" height="34" rx="17" fill="#27171A" stroke="#27171A" stroke-width="2"/>
+  <text x="480" y="514" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">OUTPUT status banner + timestamp &#8594; END</text>
+</svg>
