@@ -130,8 +130,11 @@
             </article>
           </div>
 
-          <form class="contact-form" action="#contact-form-section" method="get" aria-labelledby="message-form-heading">
+          <form class="contact-form" action="https://formsubmit.co/glazelavapie@gmail.com" method="POST" aria-labelledby="message-form-heading">
             <h2 id="message-form-heading" class="card-title">Send a Message</h2>
+            <input type="hidden" name="_subject" value="New message from CCCS 101 E-Portfolio">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" class="field-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <div class="field">
               <label for="contact-name">Your Name</label>
@@ -146,23 +149,23 @@
             <div class="field">
               <label for="contact-topic">Topic</label>
               <select id="contact-topic" name="topic">
-                <option value="software">Software &amp; AI Collaboration</option>
-                <option value="creatives">Creatives &amp; PubMat Design</option>
-                <option value="internship">Internship / Scholarship Inquiry</option>
-                <option value="peer-review">Peer Review Feedback</option>
-                <option value="general">General Hello</option>
+                <option value="Software & AI Collaboration">Software &amp; AI Collaboration</option>
+                <option value="Creatives & PubMat Design">Creatives &amp; PubMat Design</option>
+                <option value="Internship / Scholarship Inquiry">Internship / Scholarship Inquiry</option>
+                <option value="Peer Review Feedback">Peer Review Feedback</option>
+                <option value="General Hello">General Hello</option>
               </select>
             </div>
 
             <div class="field">
               <label for="contact-message">Message</label>
               <textarea id="contact-message" name="message" rows="4" required placeholder="Share your message or feedback..."></textarea>
-              <span class="field-hint">Static GitHub Pages demo form — you can also reach me via my GitHub profile.</span>
+              <span class="field-hint">Messages are sent directly to my inbox. You can also reach me via my GitHub profile.</span>
             </div>
 
-            <button type="submit" class="btn btn-primary">
+            <button type="submit" id="contact-submit" class="btn btn-primary">
               <span class="nf-icon btn-icon-yellow" aria-hidden="true">&#xf0e0;</span>
-              <span>Send Message</span>
+              <span id="contact-submit-label">Send Message</span>
             </button>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </form>
@@ -181,10 +184,7 @@
     <!-- Shared Footer -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div>
-          <p class="footer-name">Glaze Khirsten Lavapie</p>
-          <p class="muted-text">CCCS 101 E-Portfolio • BS Computer Science 1B @ CSPC</p>
-        </div>
+        <p class="footer-credit">GLAZE KHIRSTEN LAVAPIE &middot; BSCS-1B &middot; Camarines Sur Polytechnic Colleges &middot; 2026</p>
 
         <nav class="footer-nav" aria-label="Footer Navigation">
           <a href="index.html">Home</a>
@@ -245,14 +245,47 @@
         });
       }
 
-      if (contactForm && formStatus) {
+      if (contactForm && formStatus && window.fetch) {
+        var submitBtn = document.getElementById("contact-submit");
+        var submitLabel = document.getElementById("contact-submit-label");
+
         contactForm.addEventListener("submit", function (event) {
           event.preventDefault();
           var nameInput = document.getElementById("contact-name");
           var senderName = nameInput && nameInput.value ? nameInput.value.trim() : "there";
-          formStatus.textContent = "Thanks, " + senderName + "! Your message was noted (static demo — reach out via GitHub anytime).";
-          formStatus.classList.add("is-visible");
-          contactForm.reset();
+          var formData = new FormData(contactForm);
+
+          formStatus.classList.remove("is-error", "is-visible");
+          if (submitBtn) submitBtn.disabled = true;
+          if (submitLabel) submitLabel.textContent = "Sending...";
+
+          fetch("https://formsubmit.co/ajax/glazelavapie@gmail.com", {
+            method: "POST",
+            headers: { "Accept": "application/json" },
+            body: formData
+          })
+            .then(function (response) {
+              return response.json().then(function (data) {
+                return { ok: response.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (result.ok && (result.data.success === "true" || result.data.success === true)) {
+                formStatus.textContent = "Thanks, " + senderName + "! Your message has been sent successfully.";
+                formStatus.classList.add("is-visible");
+                contactForm.reset();
+              } else {
+                throw new Error(result.data && result.data.message ? result.data.message : "Could not send message.");
+              }
+            })
+            .catch(function () {
+              formStatus.textContent = "Something went wrong sending your message. Please try again or reach out via GitHub.";
+              formStatus.classList.add("is-error", "is-visible");
+            })
+            .finally(function () {
+              if (submitBtn) submitBtn.disabled = false;
+              if (submitLabel) submitLabel.textContent = "Send Message";
+            });
         });
       }
 
