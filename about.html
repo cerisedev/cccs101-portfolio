@@ -53,7 +53,7 @@
         </div>
         <div class="header-actions">
           <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+            <span class="nf-icon nf-moon" id="theme-toggle-icon" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -89,15 +89,15 @@
               </p>
               <ul class="tag-list" aria-label="Core Focus Areas">
                 <li class="pill pill-butter">
-                  <span class="nf-icon" aria-hidden="true">&#xf19d;</span>
+                  <span class="nf-icon nf-grad" aria-hidden="true"></span>
                   <span>BS Computer Science • CSPC</span>
                 </li>
                 <li class="pill pill-peach">
-                  <span class="nf-icon" aria-hidden="true">&#xf120;</span>
+                  <span class="nf-icon nf-terminal" aria-hidden="true"></span>
                   <span>Software &amp; AI</span>
                 </li>
                 <li class="pill pill-lotus">
-                  <span class="nf-icon" aria-hidden="true">&#xf1fc;</span>
+                  <span class="nf-icon nf-brush" aria-hidden="true"></span>
                   <span>Creatives &amp; Editorial</span>
                 </li>
               </ul>
@@ -184,56 +184,56 @@
           <div class="grid grid-4">
             <div class="skill-tile">
               <span class="icon-badge icon-badge-lavender">
-                <span class="nf-icon" aria-hidden="true">&#xf121;</span>
+                <span class="nf-icon nf-code" aria-hidden="true"></span>
               </span>
               <span class="skill-name">HTML5 &amp; CSS3</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-butter">
-                <span class="nf-icon" aria-hidden="true">&#xe73c;</span>
+                <span class="nf-icon nf-python" aria-hidden="true"></span>
               </span>
               <span class="skill-name">Python Basics</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-blush">
-                <span class="nf-icon" aria-hidden="true">&#xf1d3;</span>
+                <span class="nf-icon nf-git" aria-hidden="true"></span>
               </span>
               <span class="skill-name">Git &amp; GitHub</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-peach">
-                <span class="nf-icon" aria-hidden="true">&#xf120;</span>
+                <span class="nf-icon nf-terminal" aria-hidden="true"></span>
               </span>
               <span class="skill-name">Linux CLI</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-lotus">
-                <span class="nf-icon" aria-hidden="true">&#xf1fc;</span>
+                <span class="nf-icon nf-brush" aria-hidden="true"></span>
               </span>
               <span class="skill-name">Graphic Design</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-butter">
-                <span class="nf-icon" aria-hidden="true">&#xf0a1;</span>
+                <span class="nf-icon nf-megaphone" aria-hidden="true"></span>
               </span>
               <span class="skill-name">PubMat Design</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-lavender">
-                <span class="nf-icon" aria-hidden="true">&#xf044;</span>
+                <span class="nf-icon nf-edit" aria-hidden="true"></span>
               </span>
               <span class="skill-name">Editorial Writing</span>
             </div>
 
             <div class="skill-tile">
               <span class="icon-badge icon-badge-blush">
-                <span class="nf-icon" aria-hidden="true">&#xf06e;</span>
+                <span class="nf-icon nf-eye" aria-hidden="true"></span>
               </span>
               <span class="skill-name">WCAG Accessibility</span>
             </div>
@@ -256,7 +256,7 @@
             <article class="card">
               <div class="card-top">
                 <span class="icon-badge icon-badge-butter">
-                  <span class="nf-icon" aria-hidden="true">&#xf004;</span>
+                  <span class="nf-icon nf-heart" aria-hidden="true"></span>
                 </span>
                 <span class="pill pill-blush">Verified</span>
               </div>
@@ -267,7 +267,7 @@
             <article class="card card-dashed">
               <div class="card-top">
                 <span class="icon-badge icon-badge-butter">
-                  <span class="nf-icon" aria-hidden="true">&#xe73c;</span>
+                  <span class="nf-icon nf-python" aria-hidden="true"></span>
                 </span>
                 <span class="pill pill-lavender">Work in Progress</span>
               </div>
@@ -278,7 +278,7 @@
             <article class="card card-dashed">
               <div class="card-top">
                 <span class="icon-badge icon-badge-lavender">
-                  <span class="nf-icon" aria-hidden="true">&#xf251;</span>
+                  <span class="nf-icon nf-hourglass" aria-hidden="true"></span>
                 </span>
                 <span class="pill pill-lavender">In Progress</span>
               </div>
@@ -333,7 +333,8 @@
           themeToggle.setAttribute("title", label);
         }
         if (themeToggleIcon) {
-          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+          themeToggleIcon.classList.toggle("nf-sun", isDark);
+          themeToggleIcon.classList.toggle("nf-moon", !isDark);
         }
       }
 

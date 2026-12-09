@@ -53,7 +53,7 @@
         </div>
         <div class="header-actions">
           <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+            <span class="nf-icon nf-moon" id="theme-toggle-icon" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -87,23 +87,23 @@
               <h3 class="card-title">Profile Summary</h3>
               <ul class="info-list">
                 <li class="info-item">
-                  <span class="nf-icon" aria-hidden="true">&#xf2c2;</span>
+                  <span class="nf-icon nf-idcard" aria-hidden="true"></span>
                   <span>Glaze Khirsten Lavapie</span>
                 </li>
                 <li class="info-item">
-                  <span class="nf-icon" aria-hidden="true">&#xf19d;</span>
+                  <span class="nf-icon nf-grad" aria-hidden="true"></span>
                   <span>BS Computer Science 1B • CSPC</span>
                 </li>
                 <li class="info-item">
-                  <span class="nf-icon" aria-hidden="true">&#xf0c0;</span>
+                  <span class="nf-icon nf-users" aria-hidden="true"></span>
                   <span>JPCS – CSPC Chapter (Creatives Committee)</span>
                 </li>
                 <li class="info-item">
-                  <span class="nf-icon" aria-hidden="true">&#xf09b;</span>
+                  <span class="nf-icon nf-github" aria-hidden="true"></span>
                   <a href="https://github.com/cerisedev" class="text-link" target="_blank" rel="noopener noreferrer">github.com/cerisedev</a>
                 </li>
                 <li class="info-item">
-                  <span class="nf-icon" aria-hidden="true">&#xf0ac;</span>
+                  <span class="nf-icon nf-globe" aria-hidden="true"></span>
                   <a href="https://github.com/cerisedev/cccs101-portfolio" class="text-link" target="_blank" rel="noopener noreferrer">Portfolio Repository</a>
                 </li>
               </ul>
@@ -144,7 +144,7 @@
             </div>
 
             <button type="submit" id="contact-submit" class="btn btn-primary">
-              <span class="nf-icon btn-icon-yellow" aria-hidden="true">&#xf0e0;</span>
+              <span class="nf-icon nf-mail btn-icon-yellow" aria-hidden="true"></span>
               <span id="contact-submit-label">Send Message</span>
             </button>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
@@ -198,7 +198,8 @@
           themeToggle.setAttribute("title", label);
         }
         if (themeToggleIcon) {
-          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+          themeToggleIcon.classList.toggle("nf-sun", isDark);
+          themeToggleIcon.classList.toggle("nf-moon", !isDark);
         }
       }
 

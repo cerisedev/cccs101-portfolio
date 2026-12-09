@@ -1106,6 +1106,29 @@ main section[id] {
   transform: rotate(180deg) scale(1.15);
 }
 
+/* Nerd Font Glyph Classes (avoids HTML Private Use Area Charmod C073 warnings) */
+.nf-moon::before { content: "\f186"; }
+.nf-sun::before { content: "\f185"; }
+.nf-briefcase::before { content: "\f0b1"; }
+.nf-grad::before { content: "\f19d"; }
+.nf-terminal::before { content: "\f120"; }
+.nf-brush::before { content: "\f1fc"; }
+.nf-code::before { content: "\f121"; }
+.nf-globe::before { content: "\f0ac"; }
+.nf-balance::before { content: "\f24e"; }
+.nf-mail::before { content: "\f0e0"; }
+.nf-python::before { content: "\e73c"; }
+.nf-git::before { content: "\f1d3"; }
+.nf-megaphone::before { content: "\f0a1"; }
+.nf-edit::before { content: "\f044"; }
+.nf-eye::before { content: "\f06e"; }
+.nf-heart::before { content: "\f004"; }
+.nf-hourglass::before { content: "\f251"; }
+.nf-droplet::before { content: "\f043"; }
+.nf-idcard::before { content: "\f2c2"; }
+.nf-users::before { content: "\f0c0"; }
+.nf-github::before { content: "\f09b"; }
+
 /* Smooth Theme Transition (Fallback + View Transitions Circular Reveal) */
 .theme-transitioning,
 .theme-transitioning *,

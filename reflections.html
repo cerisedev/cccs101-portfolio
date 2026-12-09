@@ -53,7 +53,7 @@
         </div>
         <div class="header-actions">
           <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+            <span class="nf-icon nf-moon" id="theme-toggle-icon" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -219,7 +219,8 @@
           themeToggle.setAttribute("title", label);
         }
         if (themeToggleIcon) {
-          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+          themeToggleIcon.classList.toggle("nf-sun", isDark);
+          themeToggleIcon.classList.toggle("nf-moon", !isDark);
         }
       }
 

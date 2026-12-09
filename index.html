@@ -67,7 +67,7 @@
         </div>
         <div class="header-actions">
           <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+            <span class="nf-icon nf-moon" id="theme-toggle-icon" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -104,7 +104,7 @@
 
           <div class="hero-actions animate-enter delay-4">
             <a href="projects.html" class="btn btn-primary">
-              <span class="nf-icon btn-icon-yellow" aria-hidden="true">&#xf0b1;</span>
+              <span class="nf-icon nf-briefcase btn-icon-yellow" aria-hidden="true"></span>
               <span>See Curated Artifacts</span>
             </a>
             <a href="#about-preview" class="text-link">Scroll the Showcase</a>
@@ -193,15 +193,15 @@
               </p>
               <ul class="tag-list" aria-label="Core Focus Areas">
                 <li class="pill pill-butter">
-                  <span class="nf-icon" aria-hidden="true">&#xf19d;</span>
+                  <span class="nf-icon nf-grad" aria-hidden="true"></span>
                   <span>BSCS 1B • CSPC</span>
                 </li>
                 <li class="pill pill-peach">
-                  <span class="nf-icon" aria-hidden="true">&#xf120;</span>
+                  <span class="nf-icon nf-terminal" aria-hidden="true"></span>
                   <span>Software &amp; AI</span>
                 </li>
                 <li class="pill pill-lotus">
-                  <span class="nf-icon" aria-hidden="true">&#xf1fc;</span>
+                  <span class="nf-icon nf-brush" aria-hidden="true"></span>
                   <span>Creatives &amp; Editorial</span>
                 </li>
               </ul>
@@ -235,7 +235,7 @@
             <a href="projects.html" class="card card-lavender card-action-btn">
               <div class="card-top">
                 <span class="icon-badge icon-badge-white">
-                  <span class="nf-icon" aria-hidden="true">&#xf121;</span>
+                  <span class="nf-icon nf-code" aria-hidden="true"></span>
                 </span>
                 <span class="pill pill-white">Build</span>
               </div>
@@ -246,7 +246,7 @@
             <a href="domains.html" class="card card-butter card-action-btn">
               <div class="card-top">
                 <span class="icon-badge icon-badge-white">
-                  <span class="nf-icon" aria-hidden="true">&#xf0ac;</span>
+                  <span class="nf-icon nf-globe" aria-hidden="true"></span>
                 </span>
                 <span class="pill pill-white">Think</span>
               </div>
@@ -257,7 +257,7 @@
             <a href="reflections.html" class="card card-blush card-action-btn">
               <div class="card-top">
                 <span class="icon-badge icon-badge-white">
-                  <span class="nf-icon" aria-hidden="true">&#xf24e;</span>
+                  <span class="nf-icon nf-balance" aria-hidden="true"></span>
                 </span>
                 <span class="pill pill-white">Grow</span>
               </div>
@@ -417,7 +417,7 @@
           <div class="hero-actions">
             <a href="domains.html" class="btn btn-secondary">Explore Domains &amp; Local Need</a>
             <a href="contact.html" class="btn btn-primary">
-              <span class="nf-icon btn-icon-yellow" aria-hidden="true">&#xf0e0;</span>
+              <span class="nf-icon nf-mail btn-icon-yellow" aria-hidden="true"></span>
               <span>Get in Touch</span>
             </a>
           </div>
@@ -472,7 +472,8 @@
           themeToggle.setAttribute("title", label);
         }
         if (themeToggleIcon) {
-          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+          themeToggleIcon.classList.toggle("nf-sun", isDark);
+          themeToggleIcon.classList.toggle("nf-moon", !isDark);
         }
       }
 

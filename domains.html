@@ -53,7 +53,7 @@
         </div>
         <div class="header-actions">
           <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
-            <span class="nf-icon" id="theme-toggle-icon" aria-hidden="true">&#xf186;</span>
+            <span class="nf-icon nf-moon" id="theme-toggle-icon" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -94,7 +94,7 @@
                 <article class="card">
                   <div class="card-top">
                     <span class="icon-badge icon-badge-peach">
-                      <span class="nf-icon" aria-hidden="true">&#xf043;</span>
+                      <span class="nf-icon nf-droplet" aria-hidden="true"></span>
                     </span>
                     <span class="pill pill-peach">Field 01</span>
                   </div>
@@ -110,7 +110,7 @@
                 <article class="card">
                   <div class="card-top">
                     <span class="icon-badge icon-badge-lavender">
-                      <span class="nf-icon" aria-hidden="true">&#xf19d;</span>
+                      <span class="nf-icon nf-grad" aria-hidden="true"></span>
                     </span>
                     <span class="pill pill-lavender">Field 02</span>
                   </div>
@@ -291,7 +291,8 @@
           themeToggle.setAttribute("title", label);
         }
         if (themeToggleIcon) {
-          themeToggleIcon.innerHTML = isDark ? "&#xf185;" : "&#xf186;";
+          themeToggleIcon.classList.toggle("nf-sun", isDark);
+          themeToggleIcon.classList.toggle("nf-moon", !isDark);
         }
       }
 
