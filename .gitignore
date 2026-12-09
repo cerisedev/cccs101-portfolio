@@ -6,6 +6,10 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Local design reference (not part of deployed site)
+# Local design reference & working files (not part of deployed site)
 code.html
 *.docx
+*.odt
+.~lock.*
+res/
+evidence/
