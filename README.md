@@ -29,6 +29,7 @@ cccs101-portfolio/
 ├── css/
 │   └── style.css
 └── assets/
+    ├── icons/
     └── images/
 ```
 
