@@ -1997,6 +1997,8 @@ main section[id] {
   letter-spacing: 0.04em;
   color: var(--color-ink);
   line-height: 1.6;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .footer-nav {
@@ -2339,6 +2341,15 @@ main section[id] {
 
   .poster-title {
     font-size: clamp(1.15rem, 7.2vw, 1.75rem);
+  }
+
+  .hero-frame-wrap {
+    max-width: 100%;
+  }
+
+  .card-action-btn .card-action-cta {
+    width: 100%;
+    white-space: normal;
   }
 }
 
