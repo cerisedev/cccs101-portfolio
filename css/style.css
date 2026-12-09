@@ -417,6 +417,7 @@ section[id] {
   justify-content: center;
   width: 1.5rem;
   height: 1.5rem;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -597,6 +598,7 @@ section[id] {
 
 .botanical {
   position: absolute;
+  object-fit: contain;
   will-change: transform, opacity;
 }
 
@@ -651,6 +653,7 @@ section[id] {
   position: absolute;
   top: -3rem;
   opacity: 0;
+  object-fit: contain;
   will-change: transform, opacity;
 }
 
@@ -700,6 +703,7 @@ section[id] {
   width: 1.35rem;
   height: 1.35rem;
   opacity: 0.35;
+  object-fit: contain;
   animation: sparkle-twinkle 4.5s ease-in-out infinite;
 }
 
